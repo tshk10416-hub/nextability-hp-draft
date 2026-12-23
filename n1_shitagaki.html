@@ -689,6 +689,15 @@ body.lock{overflow:hidden}
   .cx-block.auto .cx-item.on .cx-prog{animation-name:cxprogm}
 }
 @keyframes cxprogm{to{width:calc(100% - 24px)}}
+/* LINE公式アカウントのスマホ画面だけ、実際のLINEに近い緑にする（2026-12-06 主任の依頼。画面の外の色は変えない） */
+.cx-block.rev .cx-scr{--pen:#06C755;--web-deep:#06C755;--lg-text:#058A3C}
+.cx-block.rev .l-top{background:#06C755;color:#fff;border-bottom:0}
+.cx-block.rev .l-top small{color:rgba(255,255,255,.85)}
+.cx-block.rev .bub.me{background:#86D96B;color:#1E2A22}
+.cx-block.rev .tp{background:rgba(6,199,85,.22);border-color:rgba(4,145,63,.7)}
+.cx-block.rev .cast-done,.cx-block.rev .cal-ok b,.cx-block.rev .cp-btn{color:var(--lg-text)}
+.cx-block.rev .crm-l em{color:var(--lg-text)}
+@keyframes cxhit2{to{background:#E3F7EA}}
 @media (prefers-reduced-motion:reduce){.cx-scr *,.cx-scr *::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important}.cx-prog{display:none}}
 .review-note{background:#1D3236;color:#EAF1F4;font:500 .8rem var(--body);text-align:center;padding:7px 16px;line-height:1.6}
 </style>

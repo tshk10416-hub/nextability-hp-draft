@@ -453,6 +453,15 @@ body.lock{overflow:hidden}
 .qr button{min-height:44px;font:700 .84rem/1.3 var(--body);color:var(--web-deep);background:#fff;border:1.6px solid var(--web-deep);border-radius:12px;padding:6px 8px;cursor:pointer;animation:msgin .3s ease both;transition:background .2s,color .2s}
 .qr button:hover{background:var(--web-deep);color:#fff}
 .qr button:focus-visible{outline:3px solid var(--marker);outline-offset:2px}
+/* スマホ画面の中だけ、実際のLINEに近い緑にする（2026-12-06） */
+.phone{--web-deep:#06C755}
+.ph-top{background:#06C755;color:#fff;border-bottom:0;margin:0 -9px;border-radius:26px 26px 0 0;margin-top:-12px;padding-top:38px}
+.ph-top small{color:rgba(255,255,255,.85)}
+.ph-top .sample-tag{color:#fff;border-color:rgba(255,255,255,.85);background:transparent}
+.msg.me{background:#86D96B;color:#1E2A22}
+.msg.card em{color:#058A3C}
+.qr button{color:#058A3C;border-color:#06C755}
+.qr button:hover{background:#06C755;color:#fff}
 .chat-side h3{font-family:var(--hand);font-weight:600;font-size:clamp(1.3rem,2.6vw,1.7rem);line-height:1.5;color:var(--pen);margin-bottom:14px}
 .chat-side p{color:var(--ink);margin-bottom:12px;max-width:32em}
 .tour-cta{margin-top:26px;padding-top:22px;border-top:1px dashed rgba(29,50,54,.35)}
@@ -707,6 +716,15 @@ body.lock{overflow:hidden}
   .cx-block.auto .cx-item.on .cx-prog{animation-name:cxprogm}
 }
 @keyframes cxprogm{to{width:calc(100% - 24px)}}
+/* LINE公式アカウントのスマホ画面だけ、実際のLINEに近い緑にする（2026-12-06 主任の依頼。画面の外の色は変えない） */
+.cx-block.rev .cx-scr{--pen:#06C755;--web-deep:#06C755;--lg-text:#058A3C}
+.cx-block.rev .l-top{background:#06C755;color:#fff;border-bottom:0}
+.cx-block.rev .l-top small{color:rgba(255,255,255,.85)}
+.cx-block.rev .bub.me{background:#86D96B;color:#1E2A22}
+.cx-block.rev .tp{background:rgba(6,199,85,.22);border-color:rgba(4,145,63,.7)}
+.cx-block.rev .cast-done,.cx-block.rev .cal-ok b,.cx-block.rev .cp-btn{color:var(--lg-text)}
+.cx-block.rev .crm-l em{color:var(--lg-text)}
+@keyframes cxhit2{to{background:#E3F7EA}}
 @media (prefers-reduced-motion:reduce){.cx-scr *,.cx-scr *::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important}.cx-prog{display:none}}
 .review-note{background:#1D3236;color:#EAF1F4;font:500 .8rem var(--body);text-align:center;padding:7px 16px;line-height:1.6}
 </style>
