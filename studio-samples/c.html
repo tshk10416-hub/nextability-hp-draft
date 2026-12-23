@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>株式会社NextAbility｜オーダーメイドのHP・LINE制作</title>
+<meta name="description" content="株式会社NextAbilityは、AIを活用した低コストのオーダーメイドHP・LP制作、LINE公式アカウント作成、SNS運用、ECサイト開設を中心に、東海・関東の軽貨物運送と体験型のお金の講座を行う会社です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yomogi&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--n:#00417F;--bg:#F7FAFC;--sky:#D4EAF2;--leaf:#DCEECD;--lav:#E5DFF3;--yel:#FBEDB0;--ink:#1c2c3d;--sub:#3d5268;--pop:cubic-bezier(.3,1.5,.5,1);--soft:cubic-bezier(.2,.8,.3,1);--tsh:0 12px 16px -10px rgba(0,40,80,.38),0 1px 0 rgba(0,40,80,.06)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.9 "Zen Kaku Gothic New","Yu Gothic UI",sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+img,svg{max-width:100%}
+a{color:var(--n)}
+h1,h2,h3{font-family:"Zen Maru Gothic",sans-serif;font-weight:700;color:var(--n);line-height:1.45}
+h2{font-size:clamp(26px,3.6vw,38px)}
+h3{font-size:clamp(19px,2.2vw,23px)}
+.hand{font-family:Yomogi,cursive}
+.sec{max-width:1160px;margin:auto;padding:84px 20px}
+.lede{max-width:42em;margin-top:14px}
+.sm{font-size:13px;color:var(--sub);line-height:1.7}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;border:0;font:700 16px/1.4 "Zen Kaku Gothic New",sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.btn.n{background:var(--n);color:#fff}
+.btn.y{background:var(--yel);color:var(--n);box-shadow:inset 0 0 0 1.5px #00417f40}
+.btn.w{background:#fff;color:var(--n);box-shadow:inset 0 0 0 1.5px var(--n)}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #2f7fb8;outline-offset:3px}
+.ic{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* 現れ方 */
+.js .fx{opacity:0;transform:translateY(-18px);transition:opacity .8s var(--dl,0s),transform .9s var(--soft) var(--dl,0s)}.js .fx.in{opacity:1;transform:none}
+.js .fxh .ch{display:inline-block;transform:translateY(-.55em);opacity:0;transition:transform .6s var(--soft),opacity .5s;transition-delay:calc(var(--dl,0s) + var(--i)*38ms)}.js .fxh.in .ch{transform:none;opacity:1}
+.circled{position:relative;display:inline-block}.draw{position:absolute;inset:-14% -6%;width:112%;height:128%;overflow:visible;pointer-events:none}
+.draw path,.uln path{fill:none;stroke:#2f7fb8;stroke-width:3;stroke-linecap:round}
+.js .draw path,.js .uln path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.3s .9s}.js .in .draw path,.js .in .uln path{stroke-dashoffset:0}
+.js .m-drop,.js .m-seal,.js .m-open,.js .m-pop{opacity:0}
+.js .m-drop.in{animation:drop 1s cubic-bezier(.3,.6,.3,1) var(--dl,0s) both}
+.js .m-seal.in{animation:seal .55s var(--pop) var(--dl,0s) both}
+.js .m-open.in{animation:open 1.1s var(--soft) var(--dl,0s) both;transform-origin:top}
+.js .m-pop.in{animation:popin .8s var(--pop) var(--dl,0s) both}
+@keyframes drop{0%{opacity:0;translate:0 -150px;rotate:-14deg}55%{opacity:1;translate:0 10px;rotate:4deg}75%{translate:0 -6px;rotate:-1.5deg}100%{opacity:1}}
+@keyframes seal{0%{opacity:0;scale:1.7;rotate:-12deg;translate:0 -20px}60%,100%{opacity:1}}
+@keyframes open{0%{opacity:0;transform:perspective(1100px) rotateX(-70deg)}60%,100%{opacity:1}}
+@keyframes popin{0%{opacity:0;scale:.3}100%{opacity:1;scale:1}}
+.tape{position:absolute;z-index:1;top:-12px;left:32%;width:36%;height:24px;background:#FBEDB0e0;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.js .m-drop .tape{scale:0 1;transform-origin:left}.js .m-drop.in .tape{animation:tape .35s calc(var(--dl,0s) + .95s) both}@keyframes tape{to{scale:1 1}}
+.pol{position:relative;background:#fff;padding:12px 12px 10px;box-shadow:var(--tsh);transform:rotate(-2deg);width:min(320px,100%)}
+.pol svg{display:block;width:100%;height:auto;background:#EEF4F8;stroke:var(--n);fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.pol figcaption{font-size:13px;color:var(--sub);margin-top:8px;line-height:1.6}
+/* 節の境目：道と線路 */
+.way{height:46px;background:linear-gradient(var(--n),var(--n)) top/100% 2px no-repeat,linear-gradient(var(--n),var(--n)) bottom/100% 2px no-repeat,repeating-linear-gradient(90deg,var(--n) 0 22px,transparent 22px 46px) center/100% 2px no-repeat,#EAF0F5}
+.rail{height:30px;background:linear-gradient(var(--n),var(--n)) 0 8px/100% 2px no-repeat,linear-gradient(var(--n),var(--n)) 0 20px/100% 2px no-repeat,repeating-linear-gradient(90deg,transparent 0 14px,#00417f88 14px 17px) 0 4px/100% 22px no-repeat}
+/* 冒頭 */
+.top{position:relative;display:flex;justify-content:space-between;align-items:flex-start;max-width:1200px;margin:auto;padding:0 20px;min-height:150px}
+.pole{position:relative;width:220px;height:150px}
+.pl{position:absolute;left:0;top:0;width:220px;height:160px;fill:none;stroke:var(--n)}
+.logo{position:absolute;left:44px;top:40px;background:#fff;padding:10px 12px;box-shadow:var(--tsh);transform:rotate(-2.5deg)}
+.logo img{display:block;width:150px;height:auto}
+.top .btn{margin-top:24px;min-height:46px;padding:0 20px}
+.copy{max-width:860px;margin:auto;padding:0 20px;text-align:center}
+h1{font-size:clamp(38px,5.4vw,68px);letter-spacing:.02em}
+.nb{display:inline-block}
+.uln{position:absolute;left:0;bottom:-.08em;width:100%;height:.3em;overflow:visible}
+.lead{max-width:46em;margin:18px auto 0;text-align:left;font-size:17px}
+.lead2{margin-top:22px;padding:0 20px}.hero{padding-bottom:30px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.cnote{font-size:16px;color:var(--sub);margin-top:12px}
+.town{position:relative;overflow:hidden;display:flex;justify-content:center;margin-top:18px}
+.tw{flex:none;width:max(100%,1180px);max-width:none;height:auto;display:block}
+.js .hero .sign{transform:scaleY(0);transform-box:fill-box;transform-origin:50% 100%}
+.js .hero .badge{opacity:0;transform:scale(0);transform-box:fill-box;transform-origin:center}
+.js .hero .van{transform:translateX(-1150px)}
+.js .hero .scrap{opacity:0;transform:translateY(-16px)}.hero.go .scrap{animation:scr .6s var(--pop) .2s forwards}@keyframes scr{to{opacity:1;transform:none}}
+.js .hero .nt2 tspan{opacity:0}.hero.go .nt2 tspan{animation:chin .15s linear calc(.7s + var(--i)*.18s) forwards}@keyframes chin{to{opacity:1}}
+.js .hero .arc{stroke-dasharray:1;stroke-dashoffset:1}.hero.go .arc{animation:arc 1s var(--soft) 1.9s forwards}@keyframes arc{to{stroke-dashoffset:0}}
+.js .hero .sgc{opacity:0}.hero.go .sgc{animation:chin .5s 3.4s forwards}
+.hero.go .sign{animation:rise .8s var(--pop) 2.6s forwards}
+.hero.go .badge{animation:bdg .55s var(--pop) 3.6s forwards}
+.hero.go .van{animation:drive 2.6s cubic-bezier(.25,.7,.25,1) 3.9s forwards}
+@keyframes rise{to{transform:scaleY(1)}}@keyframes bdg{to{opacity:1;transform:scale(1)}}
+@keyframes drive{82%{transform:translateX(8px)}100%{transform:none}}
+/* 道順 */
+.guide{background:#fff}
+.route{list-style:none;padding:0;margin-top:30px;display:grid;grid-template-columns:repeat(4,1fr);row-gap:30px}
+.route li{position:relative}
+.route li::before{content:"";position:absolute;top:22px;left:0;right:0;height:4px;background:var(--n)}
+.route a{position:relative;display:block;padding:0 16px 0 0;text-decoration:none;color:var(--ink);min-height:44px}
+.route i{display:block;width:30px;height:30px;border-radius:50%;background:var(--c);border:4px solid var(--n);margin:9px 0 10px;box-shadow:0 0 0 4px #fff}
+.route b{display:block;font:700 19px/1.4 "Zen Maru Gothic";color:var(--n)}
+.route span{display:block;font-size:16px;line-height:1.6;color:var(--sub);text-wrap:pretty}
+.route a:hover b{text-decoration:underline}
+/* Web制作・主役 */
+.stage{position:relative;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr);grid-template-areas:"q v" "l v" "e e";gap:22px 40px;margin-top:34px;align-items:start}
+.qw{grid-area:q}.log{grid-area:l}.view{grid-area:v}.ends{grid-area:e}
+.hint-t{display:flex;align-items:center;gap:8px;color:var(--n);font-weight:700;margin-bottom:10px}
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qb{position:relative;word-break:keep-all;min-height:58px;padding:10px 44px 10px 16px;border:1.5px solid var(--n);border-radius:16px;background:#fff;color:var(--n);font:700 16px/1.5 "Zen Kaku Gothic New",sans-serif;text-align:left;cursor:pointer}
+.qb.done{background:var(--sky);border-color:var(--sky);color:#16375a}
+.qb.done::after{content:"";position:absolute;right:17px;top:50%;width:7px;height:13px;margin-top:-9px;border:solid var(--n);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.tapq{display:none;position:absolute;right:8px;top:50%;width:30px;height:30px;margin-top:-15px;border-radius:50%;background:#00417f55;box-shadow:0 0 0 2px #fff;pointer-events:none;animation:tq 1.6s var(--soft) 3}
+.js .tapq{display:block}.js .tapq[hidden]{display:none}
+@keyframes tq{0%{transform:scale(1.7);opacity:0}30%{transform:scale(1);opacity:1}100%{transform:scale(.4);opacity:0}}
+.pd{animation:prs .35s}@keyframes prs{45%{transform:scale(.92)}}
+.log{position:relative;background:#fff;border-radius:4px 14px 14px 4px;padding:18px 16px 14px 44px;min-height:300px;box-shadow:0 12px 16px -10px rgba(0,40,80,.3),5px 5px 0 -1px #fff,5px 5px 0 0 #cfdde8,10px 10px 0 -1px #fff,10px 10px 0 0 #dbe6ee}
+.log::before{content:"";position:absolute;left:16px;top:18px;bottom:18px;width:8px;background:radial-gradient(circle,#c3d1dc 3px,transparent 3.5px) 0 0/8px 28px}
+.m{margin:0 0 12px}
+.m.q{margin-left:auto;width:fit-content;max-width:82%;background:var(--n);color:#fff;padding:8px 16px;border-radius:18px 18px 4px 18px;font-weight:700}
+.m.a{display:flex;gap:8px;align-items:flex-end;max-width:94%}
+.m.a p{background:#F1EDFA;padding:8px 16px;border-radius:18px 18px 18px 4px;font:20px/1.7 Yomogi,cursive}
+.av2{flex:none;width:34px;height:34px;border-radius:50%;background:var(--lav);color:var(--n);display:grid;place-items:center;font:700 15px "Zen Maru Gothic"}
+.kw{position:relative;display:inline-block;color:var(--n)}
+.ul{position:absolute;left:-12%;top:-28%;width:124%;height:156%;overflow:visible;pointer-events:none}
+.links{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:3}
+.links path{fill:none;stroke:#2f7fb8;stroke-width:2;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.links circle{fill:#fff;stroke:#2f7fb8;stroke-width:2}
+.links .nw path{stroke-dashoffset:1}.links .nw circle{opacity:0}
+.links .nw.on path{stroke-dashoffset:0;transition:stroke-dashoffset 1.2s var(--soft)}.links .nw.on circle{opacity:1;transition:opacity .3s 1s}
+.ul path{fill:none;stroke:var(--n);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .8s}
+.u .ul path{stroke-dashoffset:0}
+.dts i{display:inline-block;width:8px;height:8px;margin:0 3px;border-radius:50%;background:#7d93a8;animation:dt 1s infinite}.dts i:nth-child(2){animation-delay:.15s}.dts i:nth-child(3){animation-delay:.3s}
+@keyframes dt{50%{transform:translateY(-4px);opacity:.4}}
+.flyw{position:fixed;z-index:80;font:20px/1.7 Yomogi,cursive;color:var(--n);background:var(--yel);padding:0 10px;border-radius:8px;pointer-events:none;box-shadow:0 8px 12px -6px rgba(0,40,80,.35)}
+.view{position:relative;display:flex;align-items:flex-end;gap:12px;border-radius:22px;padding:22px 16px 0;background:linear-gradient(#E6F1F7,#F7FAFC 75%)}
+.shop2{flex:1;min-width:0;height:auto;display:block}
+.st{fill:var(--n);stroke:none;font:700 26px "Zen Maru Gothic",sans-serif;text-anchor:middle}.st.hd{font:17px Yomogi,cursive}.st.s{font-size:18px}
+.url .mk{margin-left:auto;font-size:12px;font-weight:700;color:var(--n);background:var(--yel);padding:0 6px;border-radius:4px}
+.mini{flex:none;width:200px;aspect-ratio:1/2;border-radius:30px;background:#13263c;padding:8px;margin-bottom:18px;box-shadow:0 24px 30px -20px rgba(0,30,60,.5)}
+.mini .scr{border-radius:23px}
+.pg{display:flex;flex-direction:column;gap:8px;padding:6px 8px}
+.pgp{position:relative;isolation:isolate;border-radius:8px;min-height:40px;display:grid;place-items:center;text-align:center;font-size:12px}
+.pgp>*{grid-area:1/1}
+.pgp .dr{position:absolute;inset:0;border:1.5px dashed #8aa3b8;border-radius:8px;color:#4f667b;display:grid;place-items:center}
+.pgh b{display:block;font:700 18px/1.3 "Zen Maru Gothic";color:var(--n)}.pgh small{font:13px Yomogi,cursive;color:var(--ink)}
+.pgi{min-height:100px}.pgi svg{width:84px;height:94px;stroke:var(--n);stroke-width:2.2;fill:none}
+.pgc{padding:6px;color:#2c3e57}.pgc .bgc{position:absolute;inset:0;background:var(--lav);border-radius:8px;z-index:-1}
+.pgb{min-height:40px}.pgb .ok{background:#06C755;color:#fff;font-weight:700;padding:7px 12px;border-radius:99px}
+.js [data-k] .ok{opacity:0;transition:opacity .5s,transform .6s var(--pop)}
+.js [data-k] .dr{transition:opacity .4s}
+.js .pgb .ok{transform:scale(.3)}
+.js .bl{transform:scale(0);transform-box:fill-box;transform-origin:center}
+.js .stem{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .8s}
+.js .aw{transform:scaleY(0);transform-box:fill-box;transform-origin:50% 0;transition:transform .8s var(--soft)}
+.js .lt,.js .seal{opacity:0}
+.s1 [data-k="1"] .ok,.s2 [data-k="2"] .ok,.s3 [data-k="3"] .ok,.s4 [data-k="4"] .ok{opacity:1;transform:none}
+.s1 [data-k="1"] .dr,.s2 [data-k="2"] .dr,.s3 [data-k="3"] .dr,.s4 [data-k="4"] .dr{opacity:0}
+.s2 .stem{stroke-dashoffset:0}.s2 .bl{transition-delay:.4s}.s3 .aw{transform:none}
+.done .lt{opacity:1;transition:opacity 1s}
+.js .done .seal{opacity:1;transform-box:fill-box;transform-origin:center;animation:seal .55s var(--pop) .3s both}
+.ends{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.js .ends{opacity:0;visibility:hidden;transition:opacity .6s}.done .ends{opacity:1;visibility:visible}
+.svc{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:30px}
+.tags{list-style:none;padding:30px 0 0;display:flex;flex-wrap:wrap;gap:46px 22px}
+.tag{position:relative;width:calc(33.3% - 15px);min-width:180px;flex:1 1 180px;background:#fff;padding:18px 16px 16px;border-radius:4px 4px 10px 10px;box-shadow:var(--tsh)}
+.tag:nth-child(even){rotate:1.2deg}.tag:nth-child(odd){rotate:-1deg}
+.tag::before{content:"";position:absolute;top:-30px;left:-14px;right:-14px;height:1.5px;background:var(--n)}
+.tag::after{content:"";position:absolute;top:-30px;left:50%;width:1.5px;height:24px;background:var(--n)}
+.tag .ic{display:block;color:var(--n);margin-bottom:6px}
+.tag b{display:block;font:700 18px/1.4 "Zen Maru Gothic";color:var(--n)}
+.tag span{display:block;font-size:16px;line-height:1.7;margin-top:4px}
+.side{display:grid;gap:22px;justify-items:start}
+/* HPとLINE */
+.demo-s{background:#EAF3F8}
+.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:30px}
+.its h3{display:flex;align-items:center;gap:8px;margin:18px 0 8px}
+.row{display:grid;gap:4px}
+.it{position:relative;display:flex;align-items:flex-start;gap:12px;width:100%;min-height:64px;padding:12px 14px 14px;border:0;border-radius:12px;background:transparent;text-align:left;font:inherit;color:var(--ink);cursor:pointer;overflow:hidden}
+.it .ic{margin-top:4px;color:var(--n)}
+.it b{display:block;font-size:17px;color:var(--n);line-height:1.5}
+.it small{display:block;font-size:16px;line-height:1.6;color:var(--sub)}
+.it.cur{background:#fff;box-shadow:inset 5px 0 0 var(--n),0 8px 14px -10px rgba(0,40,80,.4)}
+.it .bar{position:absolute;left:14px;right:14px;bottom:5px;height:3px;border-radius:2px;background:var(--n);transform:scaleX(0);transform-origin:left}
+.it.run .bar{transform:scaleX(1);transition:transform 5.4s linear}
+.duo{position:sticky;top:30px;align-self:start;height:600px}
+.mh{text-align:center;font-weight:700;color:var(--n)}
+.ph{--w:264px;position:absolute;top:44px;left:50%;width:var(--w);aspect-ratio:264/548;border-radius:38px;background:#13263c;padding:9px;box-shadow:0 30px 40px -24px rgba(0,30,60,.55);transition:transform .7s var(--soft),opacity .5s;transform:translateX(-88%);z-index:2}
+.ph.ln{transform:translateX(-12%) scale(.84);opacity:1;z-index:1}
+.duo.f-ln .ph.hp{transform:translateX(-12%) scale(.84);opacity:1;z-index:1}
+.duo.f-ln .ph.ln{transform:translateX(-88%);opacity:1;z-index:2}
+.scr{position:relative;height:100%;border-radius:30px;overflow:hidden;background:#fff;display:flex;flex-direction:column;font-size:13px;line-height:1.5;color:#111}
+.sc{display:none;flex:1;flex-direction:column;position:relative;min-height:0}
+.sc.cur{display:flex}
+.js .sc [data-t]{opacity:0;transition:opacity .4s,transform .5s var(--soft)}
+.js .sc [data-t].on{opacity:1;transform:none}
+.js .sc .up[data-t]{transform:translateY(14px)}.js .sc .rt[data-t]{transform:translateX(105%)}.js .sc .drop[data-t]{transform:translateY(-60px)}
+.js .sc .pop[data-t]{transform:scale(.3);transition:opacity .3s,transform .5s var(--pop)}
+.js .sc .rp:not(.on){display:none}.off{display:none!important}
+.tap{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(0,40,90,.32);box-shadow:0 0 0 2px #fff;pointer-events:none;z-index:9;opacity:0}
+.js .sc .tap.on{animation:tp .8s var(--soft) forwards}
+@keyframes tp{0%{opacity:0;transform:scale(1.8)}25%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.35)}}
+.url{flex:none;margin:8px 10px 4px;height:30px;border-radius:15px;background:#eef2f6;font-size:12px;display:flex;align-items:center;padding:0 12px;color:#33475b}
+.nm{display:block;text-align:center;font:700 20px "Zen Maru Gothic";color:var(--n);margin-top:6px}
+.bqi{display:block;width:96px;height:106px;margin:0 auto;stroke:var(--n);stroke-width:2;fill:none}.bqi.s{width:40px;height:44px;margin:0}
+.srch{padding:18px 12px 8px}.sbx{display:flex;align-items:center;gap:8px;height:40px;border-radius:20px;border:1.5px solid #c5d3de;padding:0 12px;font-size:14px}
+.res{list-style:none;padding:4px 12px;display:grid;gap:8px}.res li{position:relative;padding:8px 10px;border-radius:10px;background:#f3f6f9}
+.res b{display:block;color:#1a3f8a}.res span{font-size:12px;color:#2e6a3a}
+.shp{position:absolute;inset:0;background:#fff;z-index:5;display:flex;flex-direction:column;text-align:center}
+.shp p{padding:0 14px}
+.sky{position:relative;flex:none;height:118px;background:var(--sky);overflow:hidden}
+.night{position:absolute;inset:0;background:#1d3157}
+.clk{position:absolute;left:16px;top:14px;font:700 30px "Zen Maru Gothic"}
+.clk b{position:absolute;white-space:nowrap}.clk .a{display:none;color:var(--n);transition:opacity .3s}.js .clk .a{display:block}.clk .b{color:#fff}
+.clk:has(.b.on) .a{opacity:0}
+.moon{position:absolute;right:26px;top:24px;width:38px;height:38px;border-radius:50%;box-shadow:inset -11px 5px 0 var(--yel)}
+.ctr{text-align:center;color:#33475b;margin-top:4px}
+.lk{position:relative;display:block;margin:10px 14px 0;padding:8px;border-radius:10px;border:1.5px solid var(--n);color:var(--n);text-align:center;font-weight:700}
+.hrs{margin:10px 14px;padding:10px;border-radius:12px;background:var(--yel);text-align:center;display:grid}
+.ttl{font-weight:700;font-size:15px;color:var(--n);padding:4px 14px}
+.fld{margin:6px 12px;border:1.5px solid #c5d3de;border-radius:10px;padding:3px 10px}.fld span{display:block;font-size:12px;color:#4a5f73}.fld b{display:block;font-size:14px;min-height:21px}
+.sbtn{position:relative;display:block;margin:10px 12px;padding:10px;border-radius:12px;background:var(--n);color:#fff;text-align:center;font-weight:700}
+.okc{position:absolute;left:12px;right:12px;bottom:18px;background:#fff;border:1.5px solid var(--n);border-radius:14px;padding:12px;display:flex;align-items:center;gap:10px;font-weight:700;color:var(--n);box-shadow:0 10px 16px -10px rgba(0,40,80,.4)}
+.oki{position:relative;flex:none;width:32px;height:32px;border-radius:50%;background:var(--n)}
+.oki::after,.ck::after{content:"";position:absolute;left:36%;top:22%;width:28%;height:44%;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.map{position:relative;flex:1;margin-top:8px;background:#EEF4E8;overflow:hidden}.map svg{width:100%;height:100%}
+.mst{fill:none;stroke:#cad9e5;stroke-width:12}.mt{fill:var(--n);font:700 16px "Zen Maru Gothic";text-anchor:middle}
+.rl{fill:none;stroke:var(--n);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.js .rl{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.2s var(--soft)!important}.js .rl.on{stroke-dashoffset:0}
+.lbl{position:absolute;left:71%;top:31%;translate:-50% 0;background:#fff;border:1.5px solid var(--n);border-radius:8px;padding:3px 10px;font-weight:700;color:var(--n);white-space:nowrap;box-shadow:var(--tsh)}
+.tabs{display:flex;gap:6px;padding:6px 12px}.tb{position:relative;flex:1;text-align:center;padding:6px;border-radius:8px;background:#f1f4f7;font-weight:700}
+.tbl{position:absolute;left:20%;right:20%;bottom:2px;height:3px;border-radius:2px;background:var(--n)}
+.mn{display:flex;align-items:center;gap:8px;margin:4px 12px;padding:4px 6px;border-bottom:1px solid #e1e7ec}.mn span{flex:1}.mn b{color:var(--n)}
+.cap{text-align:center;font-size:12px;color:#4a5f73;margin-top:6px}
+/* LINEの画面（実際のLINEの配色） */
+.lh{flex:none;height:46px;background:#fff;color:#111;display:flex;align-items:center;gap:8px;padding:0 10px;font-weight:700;font-size:13px;border-bottom:1px solid #e4e4e4}
+.bk{width:9px;height:9px;border-left:2px solid #111;border-bottom:2px solid #111;transform:rotate(45deg);margin:0 2px}
+.av{flex:none;width:28px;height:28px;border-radius:50%;background:var(--lav);color:var(--n);display:grid;place-items:center;font-size:13px;font-weight:700}
+.lb{flex:1;min-height:0;background:#8CABD9;padding:10px 8px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;overflow:hidden}
+.yo{display:flex;align-items:flex-end;gap:6px;max-width:92%}
+.bu{padding:7px 11px;border-radius:16px;background:#fff;color:#111;font-size:13px;line-height:1.5}
+.bu small{display:block;font-size:12px;color:#3F5478}
+.me{align-self:flex-end;display:flex;align-items:flex-end;gap:4px;max-width:88%}.me .bu{background:#8DE055}
+.tm{font-size:12px;color:#3F5478;line-height:1.3;text-align:right;white-space:nowrap}
+.lf{flex:none;height:50px;background:#fff;display:flex;align-items:center;gap:6px;padding:0 8px;border-top:1px solid #e4e4e4}
+.if{flex:1;height:32px;border-radius:16px;background:#f2f2f2;display:flex;align-items:center;padding:0 12px;color:#111;overflow:hidden;white-space:nowrap}
+.gb{position:relative;display:block;background:#06C755;color:#fff;border-radius:10px;padding:8px 10px;text-align:center;font-weight:700;font-size:13px}
+.sd{position:relative;background:#06C755;color:#fff;border-radius:16px;padding:0 12px;height:32px;display:grid;place-items:center;font-size:12px;font-weight:700}
+.wb{flex:1;background:#fff;padding:10px;display:flex;flex-direction:column;gap:10px}
+.pv{display:flex;align-items:center;gap:8px;padding:8px;border-radius:12px;background:#f4f6f8}
+.frs{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}
+.fr{position:relative;flex:none;width:100%;aspect-ratio:1;border-radius:50%;background:#e7ecf1;display:grid;place-items:center;font-size:12px;font-style:normal;color:#3d5268}
+.ck{position:relative;display:inline-block;flex:none;width:20px;height:20px;border-radius:50%;background:#06C755;box-shadow:0 0 0 2px #fff;vertical-align:middle}
+.fr .ck{position:absolute;right:-4px;bottom:-4px}
+.res2{display:flex;align-items:center;gap:8px;font-weight:700}
+.cp{position:relative;background:#fff;border-radius:14px;padding:10px;display:grid;gap:6px;width:170px}.cp b{font-size:15px}.cp>span:not(.gb){font-size:12px;color:#3F5478}
+.used{position:absolute;right:6px;top:4px;rotate:-12deg;border:2px solid #3F5478;color:#3F5478;border-radius:6px;padding:0 6px;font-size:13px;font-weight:700;font-style:normal;background:#ffffffcc}
+.card{background:#fff;border-radius:14px;padding:10px;width:176px;display:grid;gap:8px}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.sl{position:relative;aspect-ratio:1;border-radius:50%;border:1.5px dashed #9bb0c4}
+.stp{position:absolute;inset:3px;border-radius:50%;background:#06C755;color:#fff;display:grid;place-items:center;font-size:12px}
+.fl{position:relative;display:flex;align-items:center;gap:8px;padding:6px 2px;border-bottom:1px solid #eee}.fl .fr{width:30px}
+.tg{border:1.5px solid #06C755;color:#05843a;border-radius:99px;padding:0 8px;font-size:12px}.fl .ck{margin-left:auto}
+.op{position:relative;display:block;margin-top:6px;border:1.5px solid #06C755;border-radius:8px;text-align:center;padding:4px;color:#05843a;font-weight:700}
+.rmn{flex:none;display:grid;grid-template-columns:1fr 1fr;background:#fff;border-top:1px solid #ddd}
+.rmn span{position:relative;height:54px;display:grid;place-items:center;font-weight:700;border-right:1px solid #eee}
+/* 事業 */
+.biz{background:#F1F7EC}
+.plaza{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:clamp(14px,4vw,56px);padding:40px 0 70px;margin-top:20px}
+.plaza::before{content:"";position:absolute;left:4%;right:4%;bottom:18px;height:150px;border:1.5px solid #00417f44;border-radius:50%}
+.plaza::after{content:"";position:absolute;left:14%;right:14%;bottom:42px;height:90px;border:1px solid #00417f2a;border-radius:50%}
+.bw{position:relative;z-index:1;display:grid;justify-items:center;gap:8px}.bw>.sm{max-width:11em;text-align:center}
+.ball{width:var(--s);aspect-ratio:1;border:0;border-radius:50%;background:var(--bc);color:var(--n);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:inherit;padding:22px;box-shadow:inset 0 -14px 26px rgba(0,65,127,.09),0 22px 18px -18px rgba(0,40,80,.45)}
+.ball svg{width:62%;height:auto;stroke:var(--n);fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.ball b{font:700 clamp(30px,3.6vw,42px)/1.2 "Zen Maru Gothic"}.ball span{font-size:16px;font-weight:700}
+.ball.boing{animation:boing .68s cubic-bezier(.3,.7,.4,1)}
+@keyframes boing{18%{transform:translateY(8px) scale(1.14,.84)}48%{transform:translateY(-60px) scale(.93,1.08)}74%{transform:scale(1.1,.9)}88%{transform:translateY(-12px)}}
+.hint2{text-align:center;font-weight:700;color:var(--n)}
+.sheet{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:80px 20px 48px;background:var(--bgc);color:var(--ink);overflow:auto;clip-path:circle(var(--r) at var(--x) var(--y));transition:clip-path .72s cubic-bezier(.75,0,.2,1)}
+.sheet.wide{clip-path:circle(150vmax at var(--x) var(--y))}.sheet::backdrop{background:transparent}
+.ins{max-width:860px;margin:auto;opacity:0;translate:0 24px;transition:opacity .5s .45s,translate .5s .45s}.sheet.wide .ins{opacity:1;translate:0}
+.sheet h3{font-size:clamp(28px,4vw,42px)}
+.x{position:absolute;top:18px;right:18px;min-height:48px;padding:0 22px;border-radius:99px;border:1.5px solid var(--n);background:#fff;color:var(--n);font:700 16px "Zen Kaku Gothic New",sans-serif;cursor:pointer}
+.ptn{font-weight:700;margin-top:6px}
+.dg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center;margin:22px 0}
+.dg svg{width:100%;height:auto;stroke:var(--n);fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;background:#ffffff8c;border-radius:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin-top:12px}.chips li{background:#fff;border-radius:99px;padding:2px 14px;font-weight:700;color:var(--n)}
+.dl2{list-style:none;padding:0;display:grid;gap:8px}.dl2 li{display:flex;gap:10px;align-items:flex-start;background:#ffffffa6;border-radius:10px;padding:8px 12px}.dl2 .ic{color:var(--n);margin-top:3px}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+/* 理念 */
+.rinen{background:#F3F0FA}
+.spread{position:relative;display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:6px;box-shadow:0 18px 26px -18px rgba(40,30,90,.35);overflow:hidden}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 20px);width:40px;background:linear-gradient(90deg,transparent,#00417f14 48%,#00417f22 50%,#00417f14 52%,transparent);pointer-events:none}
+.pgL,.pgR{padding:44px clamp(20px,4vw,48px)}
+.spread dt,.vh{margin-top:22px;font:700 19px "Zen Maru Gothic";color:var(--n)}
+.en{font:500 13px/1 "Zen Kaku Gothic New",sans-serif;letter-spacing:.06em;color:#5d6f86;margin-right:8px}
+.spread dd{margin-top:4px}
+.vals{list-style:none;padding:0;margin-top:10px}.vals li{padding:12px 0;border-bottom:1px dashed #b9c8d6}.vals .en{display:block;margin-bottom:6px}
+/* わたしたちのこと */
+.desk{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:44px;align-items:center;margin-top:34px;padding:34px;border-radius:24px;background:#E4ECF2}
+.note{position:relative;background:#fff;padding:30px 28px 26px 44px;border-radius:4px 14px 14px 4px;box-shadow:var(--tsh)}
+.note::before{content:"";position:absolute;left:16px;top:18px;bottom:18px;width:6px;background:radial-gradient(circle,#c3d1dc 2.5px,transparent 3px) 0 0/6px 26px}
+.nt{font-size:24px;color:var(--n);display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}.nt small{white-space:nowrap}.nt small{font:700 13px "Zen Kaku Gothic New";background:var(--yel);padding:0 8px;border-radius:4px;color:var(--n)}
+.rows{list-style:none;padding:0;margin-top:10px}
+.rows li{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;min-height:60px;padding:6px 0;border-bottom:1px solid #d3dfe8}
+.bx{position:relative;flex:none;width:28px;height:28px;border-radius:8px;box-shadow:inset 0 0 0 1.8px var(--n);display:grid;place-items:center}
+.bx i{position:absolute;inset:0;border-radius:inherit;background:var(--n)}
+.bx svg{position:relative;width:70%;height:70%;fill:none;stroke:#fff;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.rows .w{position:relative;flex:1;min-width:12em;font:clamp(18px,2.1vw,22px)/1.6 Yomogi,cursive}
+.rows .w::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:#00417f40;transform-origin:left}
+.pen{color:#9fb4c7}
+.tg2{font-size:14px;font-weight:700;padding:0 10px;border-radius:99px;background:var(--c);color:var(--n)}
+.js .note .w{clip-path:inset(-20% 100% -20% 0);transition:clip-path .8s linear calc(.3s + var(--i)*.55s)}.js .note.in .w{clip-path:inset(-20% 0 -20% 0)}
+.js .note .bx i{transform:scale(0);transition:transform .35s var(--pop) calc(.9s + var(--i)*.55s)}.js .note.in .bx i{transform:none}
+.js .note .bx path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .4s calc(1.1s + var(--i)*.55s)}.js .note.in .bx path{stroke-dashoffset:0}
+.js .note .w::after{transform:scaleX(0);transition:transform .5s calc(1.3s + var(--i)*.55s)}.js .note.in .w::after{transform:none}
+.open .w::after{display:none}
+.pencil{width:44px;height:16px;fill:none;stroke:var(--n);stroke-width:1.6}
+/* 採用 */
+.rec{background:#FDF8E2}
+.rg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:44px;align-items:center}
+.cond{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.cond div{background:#fff;border-radius:10px;padding:10px 14px;box-shadow:inset 0 0 0 1.5px #00417f30}
+.cond dt{font-size:16px;color:var(--sub)}.cond dd{font-weight:700;color:var(--n)}
+.fh{margin-top:50px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.fh small{font:700 13px "Zen Kaku Gothic New";background:#fff;padding:0 8px;border-radius:4px}
+.flow{position:relative;list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);margin:22px 0 28px}
+.flow::before{content:"";position:absolute;left:12.5%;right:12.5%;top:24px;height:4px;background:repeating-linear-gradient(90deg,var(--n) 0 16px,transparent 16px 26px);transform-origin:left}
+.flow li{position:relative;text-align:center;font:700 18px "Zen Maru Gothic";color:var(--n)}
+.flow i{display:block;width:52px;height:52px;margin:0 auto 8px;border-radius:50%;background:var(--c);border:3px solid var(--n);box-shadow:0 0 0 5px #FDF8E2}
+.js .flow::before{transform:scaleX(0);transition:transform 1.2s var(--soft)}.js .flow.in::before{transform:none}
+.js .flow i{scale:0;transition:scale .55s var(--pop) calc(.2s + var(--i)*.35s)}.js .flow.in i{scale:1}
+/* 会社概要・問い合わせ */
+.about{background:#fff}
+.co{display:grid;grid-template-columns:12em 1fr;margin-top:26px;padding:6px 28px;background:var(--bg);border-radius:6px;box-shadow:inset 0 0 0 1.5px #dbe6ee}
+.co dt,.co dd{padding:14px 0;border-bottom:1px solid #dbe6ee}.co dt{font-weight:700;color:var(--n)}
+.co dt:last-of-type,.co dd:last-of-type{border-bottom:0}
+.contact{background:#E8F1F7}
+.narrow{max-width:780px}
+.form{display:grid;gap:8px;margin-top:26px;background:#fff;padding:clamp(20px,4vw,40px);border-radius:8px;box-shadow:var(--tsh)}
+.form fieldset{border:0;padding:0}.form legend,.form>label{font-weight:700;color:var(--n);margin-top:10px}
+.form small{font-size:13px;margin-left:8px;padding:0 8px;border-radius:4px;background:#eef2f6;color:var(--sub)}.form small.req{background:var(--yel);color:var(--n)}
+.chk{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chk label{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border-radius:99px;background:#F1F6F9;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--n)}
+.form input:not([type=checkbox]),.form textarea{width:100%;min-height:50px;padding:10px 14px;border:1.5px solid #9fb3c4;border-radius:10px;font:16px/1.6 "Zen Kaku Gothic New",sans-serif;background:#fff;color:var(--ink)}
+.form .btn{margin-top:16px;justify-self:start;min-width:200px}
+.msg{font-weight:700;color:var(--n)}
+.ft{background:var(--n);color:#fff}
+.ft a{color:#fff}
+.ftg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:30px}
+.ftl{display:inline-block;background:#fff;padding:8px 10px;transform:rotate(-2deg);box-shadow:0 10px 14px -8px rgba(0,0,0,.4)}.ftl img{display:block;width:140px;height:auto}
+.ftn{display:flex;flex-wrap:wrap;gap:0 18px}.ftn a{display:inline-flex;align-items:center;min-height:44px}
+.ft details{margin-top:26px;border-top:1px solid #ffffff40;padding-top:14px}.ft summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
+.ft details li{font-size:14px;line-height:1.7;margin-top:4px}
+.cpy{margin-top:20px;font-size:14px;opacity:.85}
+@media(max-width:900px){.svc,.demo,.rg,.desk{grid-template-columns:minmax(0,1fr)}.duo{position:relative;top:0;order:-1}.desk{padding:22px}}
+@media(max-width:760px){
+.sec{padding:64px 18px}
+.top{min-height:126px}.pole{width:170px;height:126px}.pl{width:170px;height:124px}.logo{left:30px;top:32px}.logo img{width:116px}.top .btn{margin-top:20px;min-height:44px;padding:0 16px}
+.lead{font-size:16px}
+.tw{width:1000px}.hero{display:flex;flex-direction:column}.copy{display:contents}.copy>*{margin-left:18px;margin-right:18px}.town{order:1;margin-top:10px}.cta,.cnote{order:2}.cta{margin-top:18px}.lead{order:3}.lead2{order:4;margin:14px 18px 0;padding:0}.cnote{text-align:center}
+.route{grid-template-columns:1fr;row-gap:0}.route li::before{top:0;bottom:0;left:13px;right:auto;width:4px;height:auto}
+.route a{display:grid;grid-template-columns:30px 1fr;column-gap:16px;padding:8px 0}.route i{grid-row:span 2;margin:4px 0 0}
+.stage{grid-template-columns:minmax(0,1fr);grid-template-areas:"q" "v" "l" "e";gap:14px}.lbl{left:62%}
+.log{min-height:0}.view{flex-direction:column;align-items:center;padding:16px 12px 0}.shop2{flex:none;width:100%}.mini{width:220px;aspect-ratio:auto;min-height:330px;border-radius:28px;margin-bottom:16px}
+.qb{font-size:16px;padding:8px 30px 8px 12px;overflow-wrap:anywhere}.qb.done::after{right:12px}
+.tag{min-width:0;flex-basis:100%}
+.duo{height:500px}.ph{--w:210px;top:40px;transform:translateX(-80%)}.ph.ln,.duo.f-ln .ph.hp{transform:translateX(-20%) scale(.82)}.duo.f-ln .ph.ln{transform:translateX(-80%)}
+.row{display:flex;overflow-x:auto;gap:10px;scroll-snap-type:x mandatory;padding-bottom:8px}.it{flex:0 0 80%;scroll-snap-align:start;background:#ffffff8c}
+.plaza{flex-wrap:wrap;gap:20px 14px}.bw.web{order:-1;flex-basis:100%}.ball{width:min(var(--s),40vw);padding:12px}.web .ball{width:min(var(--s),76vw)}.ball b{font-size:28px}.plaza::before{height:240px}
+.dg{grid-template-columns:1fr}
+.spread{grid-template-columns:1fr}.spread::after{display:none}.pgR{padding-top:0}
+.note{padding:24px 16px 20px 34px}.note::before{left:10px}
+.cond{grid-template-columns:1fr}
+.flow li{font-size:16px}.flow i{width:44px;height:44px}.flow::before{top:20px}
+.co{grid-template-columns:1fr;padding:6px 18px}.co dt{border-bottom:0;padding-bottom:0}
+.ftg{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.js .fx,.js .fxh .ch,.js .m-drop,.js .m-seal,.js .m-open,.js .m-pop{opacity:1;transform:none;scale:1;translate:0;rotate:0deg}.js .m-drop .tape{scale:1 1}
+.js .draw path,.js .uln path,.js .note .bx path{stroke-dashoffset:0}
+.js .hero .sign,.js .hero .van,.js .hero .badge{transform:none;opacity:1}.js .hero .scrap,.js .hero .nt2 tspan,.js .hero .sgc{opacity:1;transform:none}.js .hero .arc{stroke-dashoffset:0}
+.js .note .w{clip-path:none}.js .note .bx i,.js .note .w::after{transform:none}.js .flow::before{transform:none}.js .flow i{scale:1}.js .done .seal{opacity:1}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="hs" viewBox="0 0 120 110"><path d="M12 46v63h96V46"/><path d="M2 50 60 6l58 44"/><path fill="none" d="M50 109V80h20v29M22 62h18v16H22zM80 62h18v16H80z"/></symbol>
+<symbol id="bd" viewBox="0 0 100 150"><path d="M4 149V6h92v143"/><path fill="none" d="M18 22h16v14H18zM42 22h16v14H42zM66 22h16v14H66zM18 52h16v14H18zM42 52h16v14H42zM66 52h16v14H66zM18 82h16v14H18zM66 82h16v14H66zM40 149v-34h20v34"/></symbol>
+<symbol id="tr" viewBox="0 0 60 100"><path fill="none" d="M30 99V56M30 70l-9-8M30 64l8-7"/><path d="M30 6c14 0 24 12 22 26 6 8 2 24-10 26-6 6-18 6-24 0-12-2-16-18-10-26C6 18 16 6 30 6z"/></symbol>
+<symbol id="van" viewBox="0 0 160 90"><path fill="#fff" d="M6 74V24q0-8 8-8h84l28 26h22q8 0 8 8v24z"/><path fill="none" d="M100 22h12l20 20h-32zM60 22v52M66 46h10"/><circle fill="#fff" cx="38" cy="76" r="12"/><circle fill="#fff" cx="124" cy="76" r="12"/></symbol>
+<symbol id="box" viewBox="0 0 60 50"><path fill="#fff" d="M4 14 30 4l26 10v28L30 48 4 42z"/><path fill="none" d="M4 14l26 10 26-10M30 24v24M17 9l26 10"/></symbol>
+<symbol id="bq" viewBox="0 0 80 90"><path fill="none" d="M40 60 30 30M40 60l2-34M40 60l12-30M40 60 22 40M40 60l20-18"/><circle cx="30" cy="26" r="9" fill="#E5DFF3"/><circle cx="43" cy="18" r="10" fill="#FBEDB0"/><circle cx="55" cy="28" r="9" fill="#F5D5DE"/><circle cx="21" cy="40" r="7" fill="#DCEECD"/><circle cx="62" cy="43" r="7" fill="#D4EAF2"/><path fill="#fff" d="M22 52h36L46 87H34z"/></symbol>
+<symbol id="board" viewBox="0 0 220 130"><path fill="none" d="M4 100h212M22 100v28M198 100v28"/><path fill="#fff" d="M40 96 64 40h112l24 56z"/><path fill="none" stroke-width="1" d="M90 40 80 96M114 40v56M138 40l10 56M52 68h136"/><circle cx="98" cy="57" r="6" fill="#FBEDB0"/><path fill="#DCEECD" d="M138 80l7-17 7 17z"/><path fill="#D4EAF2" d="M70 84l6-14 6 14z"/><ellipse cx="184" cy="92" rx="11" ry="4" fill="#FBEDB0"/><ellipse cx="184" cy="86" rx="11" ry="4" fill="#FBEDB0"/><path fill="#fff" d="M14 88l22-6 5 13-22 6z"/></symbol>
+</defs></svg>
+
+<header class="top">
+ <div class="pole">
+  <svg class="pl" viewBox="0 0 220 160" aria-hidden="true"><path d="M30 0v160M8 20h44M12 32h36" stroke-width="3"/><path d="M52 20C110 40 170 34 220 24M48 32C112 56 176 50 220 42" stroke-width="1"/></svg>
+  <figure class="logo m-drop" data-motion="in"><span class="tape"></span><img src="assets/logo.jpeg" alt="株式会社NextAbility"></figure>
+ </div>
+ <a class="btn y" href="#contact" data-pick="c-web">相談する</a>
+</header>
+
+<main>
+<section class="hero" id="top">
+ <div class="copy">
+  <h1 class="fxh" data-motion="in"><span class="nb">できることは、</span><span class="nb circled">増やせる。<svg class="uln" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M6 20C70 10 170 8 294 16"/></svg></span></h1>
+  <p class="lead fx" data-motion="in">株式会社NextAbilityは、AIを活用した低コストのHP・LP制作、SNS運用、LINE公式アカウント作成、ECサイト開設を中心に、東海・関東の軽貨物運送と自社開発のボードゲームを使ったお金の講座を行っています。</p>
+  <div class="cta fx"><a class="btn n" href="#web">Web制作を見る</a><a class="btn y" href="#contact" data-pick="c-web">HP・SNSを相談する</a></div>
+  <p class="cnote fx">HP・LP・LINE公式アカウント・SNS・ECサイトをひとつの窓口でまとめて相談できます。</p>
+ </div>
+ <div class="town">
+  <svg class="tw" viewBox="0 80 1600 320" role="img" aria-label="紺の細い線で描いた町並み。中央のお店だけに色があり、看板が立ち、歩く人のスマホに通知が届き、軽バンが店の前に止まります">
+   <g fill="none" stroke="#00417F" stroke-width=".8" opacity=".5"><path d="M0 266C170 222 330 252 480 232S770 210 920 228 1220 216 1370 236 1530 222 1600 228"/><path d="M80 266v-58h36v58M124 266v-76h28v76M1190 266v-66h40v66M1240 266v-82h28v82M1460 266v-52h40v52"/><path d="M230 118c10-14 34-14 42 0 12-4 22 6 18 14h-74c-4-8 4-16 14-14zM1290 92c10-14 34-14 42 0 12-4 22 6 18 14h-74c-4-8 4-16 14-14z"/></g>
+   <g fill="#F7FAFC" stroke="#00417F" stroke-width="1.3"><use href="#hs" x="20" y="208" width="120" height="110"/><use href="#bd" x="160" y="168" width="100" height="150"/><use href="#hs" x="280" y="197" width="132" height="121"/><use href="#tr" x="430" y="238" width="48" height="80"/><use href="#hs" x="512" y="208" width="130" height="110"/><use href="#tr" x="966" y="238" width="48" height="80"/><use href="#bd" x="1022" y="168" width="100" height="150"/><use href="#hs" x="1140" y="208" width="120" height="110"/><use href="#bd" x="1280" y="178" width="92" height="140"/><use href="#hs" x="1390" y="200" width="128" height="118"/><use href="#tr" x="1530" y="238" width="48" height="80"/></g>
+   <g fill="none" stroke="#00417F" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 318H1600M0 334H1600M0 396H1600"/><path stroke-width="1.2" stroke-dasharray="20 18" d="M0 365H1600"/>
+    <path fill="#fff" d="M700 160h200v18H700z"/><path fill="#FDF4CC" d="M710 178h180v140H710z"/>
+    <path fill="#D4EAF2" d="M702 202H898V226q-12.25 12-24.5 0q-12.25 12-24.5 0q-12.25 12-24.5 0q-12.25 12-24.5 0q-12.25 12-24.5 0q-12.25 12-24.5 0q-12.25 12-24.5 0q-12.25 12-24.5 0Z"/>
+    <path fill="#fff" d="M724 246h76v52h-76zM820 246h52v72h-52z"/><path fill="#FBEDB0" stroke="none" d="M728 250h68v44h-68z"/><path d="M762 246v52M862 284h4"/>
+    <path fill="#DCEECD" d="M878 300h18l-3 18h-12z"/><path d="M887 300c-4-10 4-16 0-24M887 290c6-6 10-4 12-8"/>
+    <g class="scrap"><path fill="#fff" stroke-width="1.4" d="M548 112h170v74H548z"/><circle cx="570" cy="122" r="3.5" fill="#D4EAF2" stroke-width="1"/><circle cx="610" cy="122" r="3.5" fill="#D4EAF2" stroke-width="1"/><circle cx="650" cy="122" r="3.5" fill="#D4EAF2" stroke-width="1"/><circle cx="690" cy="122" r="3.5" fill="#D4EAF2" stroke-width="1"/><text class="nt2" x="633" y="166" text-anchor="middle" fill="#00417F" stroke="none" font-family="Yomogi,cursive" font-size="26"><tspan style="--i:0">季</tspan><tspan style="--i:1">節</tspan><tspan style="--i:2">の</tspan><tspan style="--i:3">切</tspan><tspan style="--i:4">り</tspan><tspan style="--i:5">花</tspan></text></g>
+    <path class="arc" pathLength="1" stroke-width="1.6" d="M718 150C820 128 902 180 934 246"/>
+    <g class="sign"><path d="M914 318l8-62M954 318l-8-62"/><path fill="#fff" d="M906 250h56v42h-56z"/><path class="sgc" fill="#FBEDB0" stroke="none" d="M907 262h54v29h-54z"/><path fill="#00417F" stroke="none" d="M910 254h48v7h-48z"/><path fill="#D4EAF2" stroke="none" d="M910 265h20v17h-20z"/><path stroke-width="1.4" d="M935 268h18M935 275h13M911 287h34"/></g>
+    <circle fill="#fff" cx="672" cy="250" r="9"/><path d="M672 259v34l-7 25M672 293l7 25M672 268l10 10 2-4M672 268l-8 16"/><rect fill="#fff" x="682" y="264" width="8" height="13" rx="1.5" stroke-width="1.6"/>
+    <g class="badge"><circle cx="692" cy="262" r="6" fill="#06C755" stroke="#fff" stroke-width="1.5"/></g>
+    <g class="van"><use href="#van" x="724" y="304" width="150" height="84"/></g>
+   </g>
+  </svg>
+ </div>
+ <p class="lead lead2 fx">ヒアリングでおうかがいした言葉をそのまま形にし、お店の看板を立てるように、その会社だけのページをつくります。社名の「次の力」のとおり、お客様の仕事とここで働く一人ひとりの「できる」を増やします。</p>
+</section>
+
+<div class="way" aria-hidden="true"></div>
+
+<section class="guide" aria-labelledby="g-h">
+ <div class="sec">
+  <h2 id="g-h" class="fxh">このページの道順</h2>
+  <p class="lede fx">見たい所の駅を押すと、その場所へ進みます。</p>
+  <nav aria-label="ページの案内"><ol class="route">
+   <li class="m-seal" data-motion="in" style="--c:#D4EAF2"><a href="#web"><i></i><b>Web制作</b><span>話すほど、お店だけのページが色づく</span></a></li>
+   <li class="m-seal" data-motion="in" style="--c:#FBEDB0"><a href="#demo"><i></i><b>HPと公式LINE</b><span>毎日のやりとりを、画面で試す</span></a></li>
+   <li class="m-seal" data-motion="in" style="--c:#DCEECD"><a href="#biz"><i></i><b>事業</b><span>運ぶ・つくる・伝える</span></a></li>
+   <li class="m-seal" data-motion="in" style="--c:#E5DFF3"><a href="#rinen"><i></i><b>企業理念</b><span>一人ひとりの可能性を、次の能力へ。</span></a></li>
+   <li class="m-seal" data-motion="in" style="--c:#D4EAF2"><a href="#us"><i></i><b>わたしたちのこと</b><span>できることノート</span></a></li>
+   <li class="m-seal" data-motion="in" style="--c:#FBEDB0"><a href="#recruit"><i></i><b>採用</b><span>軽貨物ドライバー募集</span></a></li>
+   <li class="m-seal" data-motion="in" style="--c:#DCEECD"><a href="#about"><i></i><b>会社概要</b><span>所在地・事業内容</span></a></li>
+   <li class="m-seal" data-motion="in" style="--c:#00417F"><a href="#contact"><i></i><b>ご相談</b><span>問い合わせフォーム</span></a></li>
+  </ol></nav>
+ </div>
+</section>
+
+<div class="rail" aria-hidden="true"></div>
+
+<section id="web" class="web">
+ <div class="sec">
+  <h2 class="fxh">話すほど、<span class="circled">お店だけのページ<svg class="draw" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M36 16C120 0 268 4 290 50C302 90 205 116 122 112C42 108 4 88 8 58C12 30 66 12 150 10"/></svg></span>が色づく</h2>
+  <p class="lede fx">お客様の言葉をおうかがいし、決まった型にあてはめずオーダーメイドでページをつくります（画面の見本のお店は架空の「見本」です）。</p>
+
+  <div class="stage s1 s2 s3 s4 done" data-motion="main">
+   <div class="qw">
+    <p class="hint-t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="9" stroke-dasharray="3 3"/></svg>押すと、返事が届きます</p>
+    <div class="qs">
+     <button type="button" class="qb done" aria-pressed="true">どんなお店ですか<i class="tapq" data-tap aria-hidden="true"></i></button>
+     <button type="button" class="qb done" aria-pressed="true">まず何を見て<wbr>ほしいですか</button>
+     <button type="button" class="qb done" aria-pressed="true">お店の色は</button>
+     <button type="button" class="qb done" aria-pressed="true">予約はどう<wbr>受けたいですか</button>
+    </div>
+   </div>
+   <div class="log" aria-live="polite">
+    <div class="m q">どんなお店ですか</div><div class="m a u"><b class="av2" aria-hidden="true">は</b><p>駅前で、<span class="kw">季節の切り花<svg class="ul" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M14 6C46 -1 94 2 97 19C99 34 62 40 36 38C10 36 1 27 4 17C7 8 30 3 62 4"/></svg></span>を束ねています。</p></div>
+    <div class="m q">まず何を見てほしいですか</div><div class="m a u"><b class="av2" aria-hidden="true">は</b><p>見てほしいのは、店先の<span class="kw">バケツの花<svg class="ul" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M14 6C46 -1 94 2 97 19C99 34 62 40 36 38C10 36 1 27 4 17C7 8 30 3 62 4"/></svg></span>です。</p></div>
+    <div class="m q">お店の色は</div><div class="m a u"><b class="av2" aria-hidden="true">は</b><p><span class="kw">藤色<svg class="ul" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M14 6C46 -1 94 2 97 19C99 34 62 40 36 38C10 36 1 27 4 17C7 8 30 3 62 4"/></svg></span>の日よけが目印です。</p></div>
+    <div class="m q">予約はどう受けたいですか</div><div class="m a u"><b class="av2" aria-hidden="true">は</b><p>予約は、<span class="kw">LINEで<svg class="ul" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M14 6C46 -1 94 2 97 19C99 34 62 40 36 38C10 36 1 27 4 17C7 8 30 3 62 4"/></svg></span>受けられるとうれしいです。</p></div>
+   </div>
+   <div class="view">
+    <svg class="shop2" viewBox="0 0 420 360" role="img" aria-label="見本の花屋の線画。返事が届くたびに、看板・花・日よけに色が入ります">
+     <g fill="#fff" stroke="#00417F" stroke-width="1" opacity=".55"><path d="M0 330V150l40-30v210M372 330V110h48v220"/><path d="M8 170h20v20H8zM384 130h20v20h-20zM384 180h20v20h-20z"/></g>
+     <g fill="none" stroke="#00417F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 330h420"/><path fill="#fff" d="M60 104h300v226H60z"/>
+      <g data-k="1"><path d="M130 104V96M290 104V96"/><path fill="#fff" d="M100 38h220v58H100z"/><path class="dr" stroke-dasharray="6 6" stroke-width="1.2" d="M130 60h160M150 78h120"/><g class="ok"><text class="st" x="210" y="70">はなたば</text><text class="st hd" x="210" y="89">季節の切り花</text></g></g>
+      <g data-k="3"><path fill="#fff" d="M60 130H360V160q-18.75 14-37.5 0q-18.75 14-37.5 0q-18.75 14-37.5 0q-18.75 14-37.5 0q-18.75 14-37.5 0q-18.75 14-37.5 0q-18.75 14-37.5 0q-18.75 14-37.5 0Z"/><g class="aw"><path fill="#E5DFF3" d="M60 130H360V160q-18.75 14-37.5 0q-18.75 14-37.5 0q-18.75 14-37.5 0q-18.75 14-37.5 0q-18.75 14-37.5 0q-18.75 14-37.5 0q-18.75 14-37.5 0q-18.75 14-37.5 0Z"/><path stroke-width="1" d="M98 130v30M135 130v30M173 130v30M210 130v30M248 130v30M285 130v30M323 130v30"/></g></g>
+      <path fill="#fff" d="M84 196h150v104H84z"/><path class="lt" fill="#FBEDB0" stroke="none" d="M88 200h142v96H88z"/><path d="M159 196v104M84 248h150"/>
+      <path fill="#fff" d="M262 190h72v140h-72z"/><path d="M274 202h48v40h-48zM322 266v6"/>
+      <g data-k="2"><path class="dr" stroke-dasharray="4 5" stroke-width="1.2" d="M100 290c8-34 34-34 44 0"/>
+       <path class="stem" pathLength="1" d="M106 296c-2-18-8-28-14-40"/><path class="stem" pathLength="1" d="M120 296c0-22 2-34 4-50"/><path class="stem" pathLength="1" d="M134 296c4-16 10-26 18-36"/><path class="stem" pathLength="1" d="M114 296c-4-10-12-16-20-18"/>
+       <circle class="ok bl" cx="92" cy="252" r="10" fill="#E5DFF3"/><circle class="ok bl" cx="124" cy="242" r="11" fill="#FBEDB0"/><circle class="ok bl" cx="154" cy="258" r="10" fill="#F5D5DE"/><circle class="ok bl" cx="92" cy="276" r="7" fill="#DCEECD"/>
+       <path fill="#fff" d="M92 296h58l-6 34H98z"/></g>
+      <g class="seal"><g transform="rotate(8 340 40)"><rect x="312" y="24" width="56" height="32" rx="3" fill="#fff"/><text class="st s" x="340" y="46">見本</text></g></g>
+     </g>
+    </svg>
+    <div class="mini" data-demo="phone" aria-label="見本の花屋のページ">
+     <div class="scr"><div class="url">hanataba.example<span class="mk">見本</span></div>
+      <div class="pg">
+       <div class="pgp pgh" data-k="1"><span class="dr">店名</span><span class="ok"><b>はなたば</b><small>季節の切り花</small></span></div>
+       <div class="pgp pgi" data-k="2"><span class="dr">写真の場所</span><svg class="ok" aria-hidden="true"><use href="#bq"/></svg></div>
+       <div class="pgp pgc" data-k="3"><span class="ok bgc"></span><span class="dr">色</span><span class="ok">藤色の日よけが目印</span></div>
+       <div class="pgp pgb" data-k="4"><span class="dr">予約</span><span class="ok">LINEで予約する</span></div>
+      </div>
+     </div>
+    </div>
+   </div>
+   <div class="ends"><button type="button" class="btn w" data-again>もう一度見る</button><a class="btn n" href="#contact" data-pick="c-web">このページの相談をする</a></div>
+  </div>
+  <p class="sm" style="margin-top:12px">見本のお店は架空です。【要確認：見本のお店の業種と名前】</p>
+
+  <h3 class="fxh" style="margin-top:64px">ひとつの窓口で、まとめて頼めること</h3>
+  <div class="svc">
+   <ul class="tags">
+    <li class="tag m-seal" data-motion="in"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6.5 6.5h.01M9 6.5h.01"/></svg><b>HP制作</b><span>会社やお店のことを、まとめて伝える公式サイト</span></li>
+    <li class="tag m-seal" data-motion="in"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="1.5"/><path d="M9 6h6M9 10h6M9 14h4"/></svg><b>LP制作</b><span>ひとつの商品やサービスを伝える1枚のページ</span></li>
+    <li class="tag m-seal" data-motion="in"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/><path d="M16.5 7.5h.01"/></svg><b>SNSの導入・運用</b><span>アカウントの開設から投稿の運用まで</span></li>
+    <li class="tag m-seal" data-motion="in"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></svg><b>LINE公式アカウントの作成</b><span>お知らせや、やりとりの窓口に</span></li>
+    <li class="tag m-seal" data-motion="in"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h3l2 11h11l2-8H7"/><circle cx="9" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg><b>ECサイトの開設</b><span>商品をネットで販売できる自社のお店に</span></li>
+   </ul>
+   <div class="side">
+    <figure class="pol m-drop" data-motion="in"><span class="tape"></span>
+     <svg viewBox="0 0 240 160" role="img" aria-label="机の上のパソコンとノートの絵"><path d="M10 128h220"/><path fill="#fff" d="M60 50h110v68H60z"/><path fill="#D4EAF2" stroke="none" d="M66 56h98v14H66z"/><path d="M70 82h60M70 92h80M70 102h44"/><path fill="#fff" d="M44 118h142l-10 10H54z"/><path fill="#FBEDB0" d="M178 94l40 6-6 28-40-6z"/><path d="M184 106l24 4M182 114l20 3"/><path fill="#fff" d="M20 98h20v28H20z"/><path d="M40 104q9 3 0 14"/></svg>
+     <figcaption>写真予定：Web制作の打合せや作業の様子の写真【要確認：撮影内容と時期】</figcaption></figure>
+    <p class="fx">ひとつの窓口でまとめて頼めます。AI技術を活用し、低コストで提供します。</p>
+    <p class="fx">導入事例は掲載予定です。<span class="sm">【要確認：Web制作の導入事例】</span></p>
+    <a class="btn n fx" href="#contact" data-pick="c-web">HP・SNSを相談する</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="way" aria-hidden="true"></div>
+
+<section id="demo" class="demo-s">
+ <div class="sec">
+  <h2 class="fxh">HPと公式LINEで広がる毎日のやりとり</h2>
+  <p class="lede fx">項目を押すと、スマホの画面の見本が動きます。店名・内容は架空の「見本」です。</p>
+  <div class="demo">
+   <div class="its">
+    <h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>HPがあると</h3>
+    <div class="row">
+     <button type="button" class="it cur" data-s="s1" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/></svg><span><b>検索で見つけてもらえる</b><small>調べた人の画面に、お店が出てきます。</small></span><i class="bar"></i></button>
+     <button type="button" class="it" data-s="s2" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/></svg><span><b>閉店後もお店を案内できる</b><small>夜中でも、ページは開いています。</small></span><i class="bar"></i></button>
+     <button type="button" class="it" data-s="s3" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 9h8M8 13h8M8 17h4"/></svg><span><b>予約・問い合わせを受け付ける</b><small>名前と日にちを送るだけで届きます。</small></span><i class="bar"></i></button>
+     <button type="button" class="it" data-s="s4" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-6-6-11a6 6 0 0 1 12 0c0 5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg><span><b>お店までの道を案内する</b><small>駅からの道を、地図で示します。</small></span><i class="bar"></i></button>
+     <button type="button" class="it" data-s="s5" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span><b>メニューと料金を伝える</b><small>来る前に、選んでおけます。</small></span><i class="bar"></i></button>
+    </div>
+    <h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>LINE公式アカウントがあると</h3>
+    <div class="row">
+     <button type="button" class="it" data-s="s6" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l6 4V6l-6 4z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg><span><b>お知らせを友だち全員に届ける</b><small>1回押すと、全員に届きます。</small></span><i class="bar"></i></button>
+     <button type="button" class="it" data-s="s7" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4z"/><path d="M10 7v10" stroke-dasharray="2 2"/></svg><span><b>クーポン・キャンペーンで販売促進</b><small>お店で、そのまま使えます。</small></span><i class="bar"></i></button>
+     <button type="button" class="it" data-s="s8" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="12" r="2"/></svg><span><b>リピーターを増やす</b><small>スタンプがたまるショップカード。</small></span><i class="bar"></i></button>
+     <button type="button" class="it" data-s="s9" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span><b>お客様を管理する</b><small>「常連」などの目印を付け、合う人にだけ送ります。</small></span><i class="bar"></i></button>
+     <button type="button" class="it" data-s="s10" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span><b>手間なく予約してもらえる</b><small>トークの中で、日時を選ぶだけ。</small></span><i class="bar"></i></button>
+     <button type="button" class="it" data-s="s11" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10h6"/></svg><span><b>よくある質問に自動で返信</b><small>営業時間外でも、すぐ答えます。</small></span><i class="bar"></i></button>
+    </div>
+   </div>
+
+   <div class="duo">
+    <p class="mh">画面はすべて見本です</p>
+    <div class="ph hp" data-demo="phone" aria-label="ホームページの画面の見本"><div class="scr">
+     <div class="sc cur" id="s1">
+      <div class="srch"><div class="sbx"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/></svg><span class="ty" data-t="300">駅前 花屋</span></div></div>
+      <ul class="res"><li class="up" data-t="1500" data-p="2700"><b>はなたば｜季節の切り花</b><span>hanataba.example</span><i class="tap" data-tap data-t="2650"></i></li><li class="up" data-t="1700"><b>花束の選び方</b><span>example.com</span></li><li class="up" data-t="1900"><b>花屋さんの一覧</b><span>example.net</span></li></ul>
+      <div class="shp rt" data-t="3100"><div class="url">hanataba.example</div><b class="nm">はなたば</b><svg class="bqi" aria-hidden="true"><use href="#bq"/></svg><p>駅前で、季節の切り花を束ねています。</p></div>
+     </div>
+     <div class="sc" id="s2">
+      <div class="sky"><i class="night" data-t="400"></i><span class="clk"><b class="a">18:00</b><b class="b" data-t="1300">23:40</b></span><i class="moon drop" data-t="1800"></i></div>
+      <div class="url">hanataba.example</div><b class="nm">はなたば</b><p class="ctr">本日の営業は終了しました</p>
+      <span class="lk" data-p="2600">営業時間を見る<i class="tap" data-tap data-t="2550"></i></span>
+      <div class="hrs pop" data-t="3000"><b>10:00〜18:00</b><span>定休日：水曜</span></div>
+     </div>
+     <div class="sc" id="s3">
+      <div class="url">hanataba.example/yoyaku</div><p class="ttl">花束の予約</p>
+      <div class="fld"><span>お名前</span><b class="ty" data-t="300">見本 花子</b></div>
+      <div class="fld"><span>受け取り日</span><b class="ty" data-t="1300">12月28日</b></div>
+      <div class="fld"><span>ご用件</span><b class="ty" data-t="2200">花束を1つ</b></div>
+      <span class="sbtn" data-p="3300">送信する<i class="tap" data-tap data-t="3250"></i></span>
+      <div class="okc pop" data-t="3700"><i class="oki"></i>予約を受け付けました</div>
+     </div>
+     <div class="sc" id="s4">
+      <div class="url">hanataba.example/map</div>
+      <span class="lk" data-p="400">駅からの道を見る<i class="tap" data-tap data-t="350"></i></span>
+      <div class="map"><svg viewBox="0 0 240 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="mst" d="M0 60h240M0 170h240M70 0v280M170 0v280"/><rect x="24" y="200" width="70" height="40" rx="4" fill="#fff" stroke="#00417F" stroke-width="2"/><text class="mt" x="59" y="226">駅</text><path class="rl" data-t="800" pathLength="1" d="M70 200V170h100V96"/><g class="drop" data-t="2000"><path d="M170 92c-10-12-16-20-16-28a16 16 0 0 1 32 0c0 8-6 16-16 28z" fill="#E5DFF3" stroke="#00417F" stroke-width="2"/><circle cx="170" cy="64" r="5" fill="#00417F"/></g></svg><span class="lbl up" data-t="2600">はなたば（見本）</span></div>
+     </div>
+     <div class="sc" id="s5">
+      <div class="url">hanataba.example/menu</div>
+      <div class="tabs"><span class="tb" data-p="600">花束<i class="tbl" data-t="800"></i><i class="tap" data-tap data-t="550"></i></span><span class="tb">鉢植え</span></div>
+      <div class="mn up" data-t="1200"><svg class="bqi s" aria-hidden="true"><use href="#bq"/></svg><span>季節の花束</span><b>3,300円</b></div>
+      <div class="mn up" data-t="1500"><svg class="bqi s" aria-hidden="true"><use href="#bq"/></svg><span>小さなブーケ</span><b>2,200円</b></div>
+      <div class="mn up" data-t="1800"><svg class="bqi s" aria-hidden="true"><use href="#bq"/></svg><span>一輪の包み</span><b>550円</b></div>
+      <p class="cap up" data-t="2500">店名・価格はすべて見本です</p>
+     </div>
+    </div></div>
+
+    <div class="ph ln" data-demo="line" aria-label="LINE公式アカウントの画面の見本"><div class="scr">
+     <div class="sc cur" id="s6">
+      <div class="lh"><i class="bk"></i>メッセージ配信（見本）</div>
+      <div class="wb"><div class="pv"><svg class="bqi s" aria-hidden="true"><use href="#bq"/></svg><p>冬の花束、入りました。</p></div>
+       <span class="gb" data-p="900">友だち全員に配信<i class="tap" data-tap data-t="850"></i></span>
+       <div class="frs"><i class="fr">A<b class="ck pop" data-t="1400"></b></i><i class="fr">B<b class="ck pop" data-t="1580"></b></i><i class="fr">C<b class="ck pop" data-t="1760"></b></i><i class="fr">D<b class="ck pop" data-t="1940"></b></i><i class="fr">E<b class="ck pop" data-t="2120"></b></i><i class="fr">F<b class="ck pop" data-t="2300"></b></i><i class="fr">G<b class="ck pop" data-t="2480"></b></i><i class="fr">H<b class="ck pop" data-t="2660"></b></i><i class="fr">I<b class="ck pop" data-t="2840"></b></i><i class="fr">J<b class="ck pop" data-t="3020"></b></i></div>
+       <p class="res2 up" data-t="3500"><i class="ck"></i>10人に届きました</p></div>
+     </div>
+     <div class="sc" id="s7">
+      <div class="lh"><i class="bk"></i><b class="av">は</b>はなたば（見本）</div>
+      <div class="lb"><div class="yo up" data-t="300"><b class="av">は</b><p class="bu">週末だけのクーポンです。</p></div>
+       <div class="yo up" data-t="1000"><b class="av">は</b><div class="cp"><b>花束 100円引き</b><span>12月末まで（見本）</span><span class="gb" data-p="2300">使う<i class="tap" data-tap data-t="2250"></i></span><i class="used pop" data-t="2700">使用済み</i></div></div>
+       <div class="me up" data-t="3400"><span class="tm">既読<br>10:05</span><p class="bu">今日使いました</p></div></div>
+      <div class="lf"><span class="if"></span><span class="sd">送信</span></div>
+     </div>
+     <div class="sc" id="s8">
+      <div class="lh"><i class="bk"></i><b class="av">は</b>はなたば（見本）</div>
+      <div class="lb"><div class="yo"><b class="av">は</b><div class="card"><b>ショップカード</b><span class="gb" data-p="300">スタンプをもらう<i class="tap" data-tap data-t="250"></i></span>
+       <div class="slots"><i class="sl"><b class="stp pop" data-t="700">花</b></i><i class="sl"><b class="stp pop" data-t="1150">花</b></i><i class="sl"><b class="stp pop" data-t="1600">花</b></i><i class="sl"><b class="stp pop" data-t="2050">花</b></i><i class="sl"><b class="stp pop" data-t="2500">花</b></i><i class="sl"><b class="stp pop" data-t="2950">花</b></i></div></div></div>
+       <div class="yo up" data-t="3500"><b class="av">は</b><p class="bu">6個たまりました。次回、一輪おまけします（見本）</p></div></div>
+     </div>
+     <div class="sc" id="s9">
+      <div class="lh"><i class="bk"></i>友だちリスト（見本）</div>
+      <div class="wb">
+       <div class="fl" data-p="800"><i class="fr">A</i>Aさん<b class="tg pop" data-t="1000">常連</b><b class="ck pop" data-t="3300"></b><i class="tap" data-tap data-t="750"></i></div>
+       <div class="fl"><i class="fr">B</i>Bさん</div>
+       <div class="fl" data-p="1700"><i class="fr">C</i>Cさん<b class="tg pop" data-t="1900">常連</b><b class="ck pop" data-t="3500"></b><i class="tap" data-tap data-t="1650"></i></div>
+       <div class="fl"><i class="fr">D</i>Dさん</div>
+       <span class="gb" data-p="2700">「常連」にだけ送る<i class="tap" data-tap data-t="2650"></i></span>
+       <p class="res2 up" data-t="3900"><i class="ck"></i>常連の2人にだけ届きました</p>
+      </div>
+     </div>
+     <div class="sc" id="s10">
+      <div class="lh"><i class="bk"></i><b class="av">は</b>はなたば（見本）</div>
+      <div class="lb"><div class="yo"><b class="av">は</b><p class="bu">ご予約は下のメニューからどうぞ。</p></div>
+       <div class="me up" data-t="1100"><span class="tm">既読<br>10:10</span><p class="bu">予約する</p></div>
+       <div class="yo up" data-t="1700"><b class="av">は</b><div class="bu">日時を選んでください<span class="op" data-p="2800">12/27 10:00<i class="tap" data-tap data-t="2750"></i></span><span class="op">12/28 14:00</span></div></div>
+       <div class="me up" data-t="3200"><span class="tm">既読<br>10:10</span><p class="bu">12/27 10:00</p></div>
+       <div class="yo up" data-t="3900"><b class="av">は</b><p class="bu"><i class="ck"></i> 予約が確定しました</p></div></div>
+      <div class="rmn"><span data-p="750">予約する<i class="tap" data-tap data-t="700"></i></span><span>メニュー</span></div>
+     </div>
+     <div class="sc" id="s11">
+      <div class="lh"><i class="bk"></i><b class="av">は</b>はなたば（見本）</div>
+      <div class="lb"><div class="yo"><b class="av">は</b><p class="bu">ご質問をどうぞ。</p></div>
+       <div class="me up" data-t="1900"><span class="tm">既読<br>23:12</span><p class="bu">駐車場はありますか</p></div>
+       <div class="yo up" data-t="2300"><b class="av">は</b><p class="bu"><span class="dts" data-x="3200"><i></i><i></i><i></i></span><span class="rp" data-t="3200">お店の裏に2台分あります。<small>自動返信（見本）</small></span></p></div></div>
+      <div class="lf"><span class="if"><span class="ty" data-t="300" data-x="1800">駐車場はありますか</span></span><span class="sd" data-p="1600">送信<i class="tap" data-tap data-t="1550"></i></span></div>
+     </div>
+    </div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="rail" aria-hidden="true"></div>
+
+<section id="biz" class="biz">
+ <div class="sec">
+  <h2 class="fxh">町を走り、つくり、伝える仕事</h2>
+  <p class="lede fx">それぞれの丸を押すと、くわしい内容と相談の入口が開きます。</p>
+  <div class="plaza">
+   <div class="bw m-pop" data-motion="in"><button type="button" class="ball" data-open="d-run" data-motion="open" aria-haspopup="dialog" style="--bc:#DCEECD;--s:236px"><svg viewBox="0 0 220 120" aria-hidden="true"><use href="#van" x="8" y="22" width="150" height="84"/><use href="#box" x="160" y="62" width="46" height="40"/></svg><b>運ぶ</b><span>運送事業</span></button></div>
+   <div class="bw web m-pop" data-motion="in"><button type="button" class="ball" data-open="d-web" data-motion="open" aria-haspopup="dialog" style="--bc:#D4EAF2;--s:320px"><svg viewBox="0 0 220 130" aria-hidden="true"><rect x="12" y="12" width="150" height="100" rx="8" fill="#fff"/><path d="M12 32h150"/><rect x="26" y="44" width="56" height="40" fill="#FBEDB0"/><path d="M94 50h52M94 62h40M94 74h48"/><rect x="150" y="38" width="56" height="88" rx="9" fill="#fff"/><rect x="159" y="52" width="38" height="22" fill="#E5DFF3"/><path d="M160 84h34M160 94h24"/><rect x="159" y="104" width="38" height="12" rx="6" fill="#DCEECD"/></svg><b>つくる</b><span>Web制作</span></button></div>
+   <div class="bw m-pop" data-motion="in"><button type="button" class="ball" data-open="d-fp" data-motion="open" aria-haspopup="dialog" style="--bc:#E5DFF3;--s:236px"><svg viewBox="0 0 220 130" aria-hidden="true"><use href="#board"/></svg><b>伝える</b><span>FP事業</span></button><span class="sm">写真予定：講座の様子の写真</span></div>
+  </div>
+  <p class="hint2 fx">丸を押すと、くわしく開きます</p>
+ </div>
+
+ <dialog class="sheet" id="d-run" style="--bgc:#DCEECD" aria-labelledby="t-run"><button type="button" class="x" data-close>閉じる</button><div class="ins">
+  <h3 id="t-run">運ぶ　運送事業</h3>
+  <p class="ptn">主要取引先：渡辺パイプ株式会社、ヤマト運輸株式会社、日本郵政株式会社</p>
+  <div class="dg"><p>東海・関東の企業配送を軽貨物で支えます。業務の効率化と安定した物流体制の構築を通じて、双方の持続的な事業発展を目指します。</p>
+   <svg viewBox="0 0 260 150" role="img" aria-label="荷物を積んだ軽バンの絵"><path d="M6 132h248"/><use href="#van" x="20" y="44" width="160" height="90"/><use href="#box" x="186" y="96" width="44" height="36"/><use href="#box" x="196" y="62" width="36" height="32"/></svg></div>
+  <p class="sm">写真予定：ドライバーと車両の写真　【要確認：主要取引先の社名掲載許可】</p>
+  <div class="acts"><a class="btn n" href="#contact" data-pick="c-run">運送について相談する</a><a class="btn w" href="#recruit">ドライバー募集を見る</a></div>
+ </div></dialog>
+
+ <dialog class="sheet" id="d-web" style="--bgc:#D4EAF2" aria-labelledby="t-web"><button type="button" class="x" data-close>閉じる</button><div class="ins">
+  <h3 id="t-web">つくる　Web制作</h3>
+  <p style="margin-top:10px">HP・LP・SNS・LINE公式アカウント・ECサイトをオーダーメイドで整えます。AI技術を活用し、低コストで提供します。</p>
+  <ul class="dl2" style="margin-top:18px">
+   <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg><span><b>HP制作</b>　会社やお店のことを、まとめて伝える公式サイト</span></li>
+   <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="1.5"/><path d="M9 6h6M9 10h6"/></svg><span><b>LP制作</b>　ひとつの商品やサービスを伝える1枚のページ</span></li>
+   <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/></svg><span><b>SNSの導入・運用</b>　アカウントの開設から投稿の運用まで</span></li>
+   <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span><b>LINE公式アカウントの作成</b>　お知らせや、やりとりの窓口に</span></li>
+   <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h3l2 11h11l2-8H7"/><circle cx="9" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg><span><b>ECサイトの開設</b>　商品をネットで販売できる自社のお店に</span></li>
+  </ul>
+  <div class="acts"><a class="btn n" href="#contact" data-pick="c-web">HP・SNSを相談する</a><a class="btn w" href="#web">Web制作の見本を見る</a></div>
+ </div></dialog>
+
+ <dialog class="sheet" id="d-fp" style="--bgc:#E5DFF3" aria-labelledby="t-fp"><button type="button" class="x" data-close>閉じる</button><div class="ins">
+  <h3 id="t-fp">伝える　FP事業</h3>
+  <div class="dg"><div><p>自社開発のボードゲームで、人生でどのくらいお金がかかるか、結婚後や子どもがいる場合に実際いくら必要かを学ぶ体験型の講座です。パートナー企業様のイベントで活用されています。</p>
+   <ul class="chips"><li>結婚資金</li><li>教育費</li><li>物価高</li><li>年金</li></ul></div>
+   <figure><svg viewBox="0 0 220 130" role="img" aria-label="机に置いた盤とコマの絵"><use href="#board"/></svg><figcaption class="sm">写真予定：講座の様子の写真</figcaption></figure></div>
+  <p class="sm">【要確認：FP講座の詳細情報（ゲームの名称・所要時間・対象・パートナー企業名の掲載可否）】</p>
+  <div class="acts"><a class="btn n" href="#contact" data-pick="c-fp">講座・イベントについて相談する</a></div>
+ </div></dialog>
+</section>
+
+<div class="way" aria-hidden="true"></div>
+
+<section id="rinen" class="rinen">
+ <div class="sec">
+  <div class="spread m-open" data-motion="in">
+   <div class="pgL">
+    <h2 class="fxh"><span class="nb">一人ひとりの可能性を、</span><span class="nb">次の能力へ。</span></h2>
+    <dl>
+     <dt><span class="en">MISSION</span>使命</dt><dd>個の可能性を最大限に引き出し、挑戦を通じて新たな価値を創造する。</dd>
+     <dt><span class="en">VISION</span>目指す未来</dt><dd>一人ひとりが自分の能力と価値を発揮し、成長し続けられる社会をつくる。</dd>
+    </dl>
+   </div>
+   <div class="pgR">
+    <p class="vh"><span class="en">VALUE</span>大切にする価値観</p>
+    <ul class="vals">
+     <li><span class="en">CHALLENGE</span>現状に満足せず、挑戦し続ける。</li>
+     <li><span class="en">GROWTH</span>昨日の自分を超え、成長し続ける。</li>
+     <li><span class="en">INDIVIDUALITY</span>一人ひとりの個性と可能性を尊重する。</li>
+     <li><span class="en">ACTION</span>考えるだけでなく、行動で未来を変える。</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="rail" aria-hidden="true"></div>
+
+<section id="us" class="us">
+ <div class="sec">
+  <h2 class="fxh">一人ひとりが「次はこれ」を書きこめる会社</h2>
+  <p class="lede fx">ひとつの仕事に閉じず、運送・Web・講座をまたいで挑戦できるのがNextAbilityの社風です。社員それぞれの「できる」が増えるほど、お客様に届けられる力も広がります。</p>
+  <div class="desk">
+   <div class="note m-open" data-motion="in">
+    <p class="nt hand">ある社員の、できることノート<small>サンプル</small></p>
+    <ul class="rows">
+     <li style="--i:0"><span class="bx"><i></i><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="w">担当ルートを一人で回れるようになった</span><span class="tg2" style="--c:#DCEECD">運ぶ</span></li>
+     <li style="--i:1"><span class="bx"><i></i><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="w">会社のSNSに、はじめて投稿した</span><span class="tg2" style="--c:#D4EAF2">つくる</span></li>
+     <li style="--i:2"><span class="bx"><i></i><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="w">お客様のLPの文章を一緒に考えた</span><span class="tg2" style="--c:#D4EAF2">つくる</span></li>
+     <li class="open" style="--i:3"><span class="bx"></span><span class="w">次は、イベントでお金の話を<span class="pen">してみたい</span></span><svg class="pencil" viewBox="0 0 44 16" aria-hidden="true"><path d="M2 14l6-2L40 4l2 2-32 8zM34 5.5l2 3"/></svg><span class="tg2" style="--c:#E5DFF3">伝える</span></li>
+    </ul>
+   </div>
+   <figure class="pol m-drop" data-motion="in" style="transform:rotate(2.5deg)"><span class="tape"></span>
+    <svg viewBox="0 0 240 160" role="img" aria-label="机を囲んで話す二人の絵"><path d="M10 124h220"/><path fill="#fff" d="M50 96h140v10H50z"/><path d="M62 106v18M178 106v18"/><circle cx="74" cy="56" r="12" fill="#fff"/><path d="M58 96c0-16 6-26 16-26s16 10 16 26"/><circle cx="166" cy="56" r="12" fill="#fff"/><path d="M150 96c0-16 6-26 16-26s16 10 16 26"/><path fill="#FBEDB0" d="M100 84h40v12h-40z"/><path fill="#D4EAF2" d="M108 70h24v14h-24z"/></svg>
+    <figcaption>写真予定：社員の働く様子の写真【要確認：撮影内容と時期】</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<div class="way" aria-hidden="true"></div>
+
+<section id="recruit" class="rec">
+ <div class="sec">
+  <div class="rg">
+   <div>
+    <h2 class="fxh"><span class="nb">東海・関東の道を走る、</span><span class="nb">軽貨物ドライバー募集</span></h2>
+    <p class="lede fx">東海・関東エリアで企業様の荷物を届ける軽貨物ドライバーを募集しています。</p>
+    <dl class="cond fx"><div><dt>雇用形態</dt><dd>確認中</dd></div><div><dt>勤務地</dt><dd>確認中</dd></div><div><dt>給与</dt><dd>確認中</dd></div></dl>
+    <p class="sm" style="margin-top:8px">【要確認：採用条件の詳細】</p>
+   </div>
+   <figure class="pol m-drop" data-motion="in"><span class="tape"></span>
+    <svg viewBox="0 0 240 150" role="img" aria-label="道に止まった軽バンと荷物の絵"><path d="M6 126h228M6 140h228"/><path stroke-dasharray="10 8" stroke-width="1" d="M6 133h228"/><use href="#van" x="24" y="40" width="150" height="84"/><use href="#box" x="180" y="88" width="42" height="36"/></svg>
+    <figcaption>写真予定：ドライバーと車両の写真</figcaption></figure>
+  </div>
+  <h3 class="fh fxh">応募の流れ<small>掲載イメージ</small></h3>
+  <ol class="flow" data-motion="in">
+   <li style="--i:0;--c:#FBEDB0"><i></i>応募</li><li style="--i:1;--c:#D4EAF2"><i></i>面談</li><li style="--i:2;--c:#DCEECD"><i></i>職場見学</li><li style="--i:3;--c:#E5DFF3"><i></i>採用</li>
+  </ol>
+  <p class="fx">採用についての相談は、下の問い合わせフォームから受け付けています。</p>
+  <p class="fx" style="margin-top:14px"><a class="btn n" href="#contact" data-pick="c-job">採用について相談する</a></p>
+ </div>
+</section>
+
+<div class="rail" aria-hidden="true"></div>
+
+<section id="about" class="about">
+ <div class="sec">
+  <h2 class="fxh">会社概要</h2>
+  <dl class="co fx">
+   <dt>会社名</dt><dd>株式会社NextAbility</dd>
+   <dt>代表取締役</dt><dd>山内 優</dd>
+   <dt>所在地</dt><dd>愛知県豊橋市佐藤三丁目17-7</dd>
+   <dt>設立</dt><dd>2022年2月22日</dd>
+   <dt>資本金</dt><dd>100万円</dd>
+   <dt>従業員数</dt><dd>10人（業務委託を含む）</dd>
+   <dt>事業内容</dt><dd>運送事業、HP作成・SNS運用事業、FP事業</dd>
+   <dt>主要取引先</dt><dd>渡辺パイプ株式会社、ヤマト運輸株式会社、日本郵政株式会社</dd>
+   <dt>電話・メール・営業時間</dt><dd>【要確認：掲載有無と内容】</dd>
+  </dl>
+ </div>
+</section>
+
+<div class="way" aria-hidden="true"></div>
+
+<section id="contact" class="contact">
+ <div class="sec narrow">
+  <h2 class="fxh">ご相談・お問い合わせ</h2>
+  <p class="lede fx">HP・LP・LINE公式アカウント・SNS・ECサイトをひとつの窓口でまとめて相談できます。運送・講座・採用の相談も受け付けています。</p>
+  <form class="form" action="#" method="post">
+   <fieldset><legend>ご相談の内容（複数選べます）</legend>
+    <div class="chk">
+     <label><input type="checkbox" id="c-run" name="topic" value="運送">運送について</label>
+     <label><input type="checkbox" id="c-web" name="topic" value="web">HP・SNS・LINE・ECについて</label>
+     <label><input type="checkbox" id="c-fp" name="topic" value="講座">講座・イベントについて</label>
+     <label><input type="checkbox" id="c-job" name="topic" value="採用">採用について</label>
+    </div></fieldset>
+   <label for="f-co">会社名<small>任意</small></label><input id="f-co" name="company" autocomplete="organization">
+   <label for="f-nm">お名前<small class="req">必須</small></label><input id="f-nm" name="name" required autocomplete="name">
+   <label for="f-ct">メールアドレスまたは電話番号<small class="req">必須</small></label><input id="f-ct" name="contact" required>
+   <label for="f-ms">ご相談内容</label><textarea id="f-ms" name="message" rows="5"></textarea>
+   <button class="btn n" type="submit">送信する</button>
+   <p class="sm">このフォームは送信がまだ動かない見本です（送信方法と個人情報の取り扱いは【要確認：フォーム送信先・プライバシーポリシー】）。</p>
+   <p class="msg" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="ft">
+ <div class="sec">
+  <div class="ftg">
+   <div><span class="ftl"><img src="assets/logo.jpeg" alt="株式会社NextAbility"></span><p style="margin-top:16px">株式会社NextAbility<br>愛知県豊橋市佐藤三丁目17-7</p></div>
+   <nav class="ftn" aria-label="フッターの案内"><a href="#web">Web制作</a><a href="#demo">HPと公式LINE</a><a href="#biz">事業</a><a href="#rinen">企業理念</a><a href="#us">わたしたちのこと</a><a href="#recruit">採用</a><a href="#about">会社概要</a><a href="#contact">ご相談</a></nav>
+  </div>
+  <p class="cpy">© 株式会社NextAbility</p>
+ </div>
+</footer>
+
+<script>
+(()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],RM=matchMedia('(prefers-reduced-motion:reduce)').matches,SM=()=>matchMedia('(max-width:760px)').matches;
+// 見出しを1文字ずつに
+$$('.fxh').forEach(h=>{let i=0;h.setAttribute('aria-label',h.textContent.trim());(function w(n){[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();[...c.textContent].forEach(x=>{const s=document.createElement('span');s.className='ch';s.style.setProperty('--i',i++);s.textContent=x;f.append(s)});c.replaceWith(f)}else if(c.nodeType===1&&!/svg|br|small/i.test(c.tagName))w(c)})})(h)});
+// 見えた物を上から順に0.11秒ずつ
+const io=new IntersectionObserver(es=>es.filter(e=>e.isIntersecting).map(e=>e.target).sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top).forEach((el,n)=>{el.style.setProperty('--dl',n*.11+'s');el.classList.add('in');io.unobserve(el)}),{threshold:.12});
+$$('.fx,.fxh,.m-drop,.m-seal,.m-open,.m-pop,.flow').forEach(e=>io.observe(e));
+// 冒頭の町：看板・通知・軽バン
+const hero=$('.hero');setTimeout(()=>hero.classList.add('go'),RM?0:200);
+// 選んだ相談の項目に印を付ける
+const pick=a=>{const c=a.dataset.pick&&document.getElementById(a.dataset.pick);if(c)c.checked=true;return c};
+$$('[data-pick]').forEach(a=>a.addEventListener('click',()=>pick(a)));
+
+// 主役：質問 → 返事 → 言葉が飛んで、お店とページが色づく
+const st=$('.stage');if(st){const log=$('.log',st),qb=$$('.qb',st),tap=$('.tapq',st);
+ const A=[['駅前で、','季節の切り花','を束ねています。'],['見てほしいのは、店先の','バケツの花','です。'],['','藤色','の日よけが目印です。'],['予約は、','LINEで','受けられるとうれしいです。']];
+ const UL='<svg class="ul" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M14 6C46 -1 94 2 97 19C99 34 62 40 36 38C10 36 1 27 4 17C7 8 30 3 62 4"/></svg>',AV='<b class="av2" aria-hidden="true">は</b>';
+ let tm=[],busy=0,n=0,au=1;const L=(f,ms)=>tm.push(setTimeout(f,ms));const nextAuto=()=>{if(!au)return;const j=qb.findIndex(b=>!b.classList.contains('done'));if(j>-1)ask(j)};
+ const add=(c,h)=>{const d=document.createElement('div');d.className='m '+c;d.innerHTML=h;log.append(d);log.scrollTop=log.scrollHeight;return d};
+ const rep=i=>`${AV}<p>${A[i][0]}<span class="kw" data-i="${i}">${A[i][1]}${UL}</span>${A[i][2]}</p>`;
+ const tg=i=>i<3?$(`svg [data-k="${i+1}"]`,st):$('.pgb',st);
+ const nx=()=>{const b=qb.find(b=>!b.classList.contains('done'));if(b)b.append(tap);tap.hidden=!b};
+ const fin=i=>{st.classList.add('s'+(i+1));qb[i].classList.add('done');qb[i].setAttribute('aria-pressed','true');n++;nx()};
+ const end=()=>st.classList.add('done');
+ const NS='http://www.w3.org/2000/svg',lk=document.createElementNS(NS,'svg'),LP=[],SH=[1,2,3].map(k=>$(`svg [data-k="${k}"]`,st));lk.setAttribute('class','links');lk.setAttribute('aria-hidden','true');st.append(lk);
+ const pt=(e,R,x=.5)=>{const r=e.getBoundingClientRect();return[Math.round(r.left-R.left+r.width*x),Math.round(r.top-R.top+r.height/2)]};
+ const link=(i,an)=>{const k=log.querySelector(`.kw[data-i="${i}"]`)||$$('.kw',log)[i],pg=$(`.pgp[data-k="${i+1}"]`,st);if(!k||!pg)return;const R=st.getBoundingClientRect(),a=pt(k,R),p=pt(pg,R,0),s=SH[i]?pt(SH[i],R):null,q=(u,v,h)=>` Q${(u[0]+v[0])/2},${Math.min(u[1],v[1])-h} ${v}`;
+  let g=LP[i];if(!g){g=document.createElementNS(NS,'g');g.innerHTML='<path pathLength="1"/><circle r="4.5"/><circle r="4.5"/>';lk.append(g);LP[i]=g;if(an){g.classList.add('nw');requestAnimationFrame(()=>requestAnimationFrame(()=>g.classList.add('on')))}}
+  const [pa,c1,c2]=g.children,m=s||p;const nr=innerWidth<=760;/* スマホは縦に並ぶので、文章の上を通らないように、お店からページまでだけを結ぶ */g.style.display=nr&&!s?'none':'';pa.setAttribute('d',nr&&s?'M'+s+q(s,p,30):'M'+a+(s?q(a,s,50)+q(s,p,30):q(a,p,50)));c1.setAttribute('cx',m[0]);c1.setAttribute('cy',m[1]);c2.setAttribute('cx',p[0]);c2.setAttribute('cy',p[1])};
+ const relink=()=>LP.forEach((g,i)=>g&&link(i));addEventListener('resize',relink);if(document.fonts)document.fonts.ready.then(relink);
+ const ask=i=>{const b=qb[i];if(busy||b.classList.contains('done'))return;busy=1;b.classList.add('pd');setTimeout(()=>b.classList.remove('pd'),350);tap.hidden=true;add('q',b.textContent);
+  if(RM){add('a u',rep(i));fin(i);link(i);busy=0;if(n===4)end();return}
+  let d;L(()=>d=add('a dts',AV+'<p><i></i><i></i><i></i></p>'),250);
+  L(()=>{d.remove();const r=add('a',rep(i));setTimeout(()=>r.classList.add('u'),120)},1150);
+  L(()=>{const k=$$('.kw',log).pop(),P=k.getBoundingClientRect(),Q=tg(i).getBoundingClientRect(),f=document.createElement('span');f.className='flyw';f.textContent=A[i][1];f.style.left=P.left+'px';f.style.top=P.top+'px';document.body.append(f);
+   const dx=Q.left+Q.width/2-P.left-P.width/2,dy=Q.top+Q.height/2-P.top-P.height/2;
+   f.animate([{transform:'none'},{transform:'translate(0,-28px) scale(1.15)',offset:.18},{transform:`translate(${dx*.5}px,${Math.min(dy*.5,0)-120}px) scale(1.05)`,offset:.6},{transform:`translate(${dx}px,${dy}px) scale(.5)`,opacity:.15}],{duration:820,easing:'cubic-bezier(.45,0,.3,1)',fill:'forwards'});setTimeout(()=>f.remove(),850)},1850);
+  L(()=>{fin(i);link(i,1)},2650);L(()=>{busy=0;if(n===4)L(end,150);else if(au)L(nextAuto,700)},2900)};
+ const reset=()=>{tm.forEach(clearTimeout);tm=[];busy=0;n=0;LP.forEach(g=>g&&g.remove());LP.length=0;log.innerHTML='<div class="m a">'+AV+'<p>花屋「はなたば」（見本）です。気になることを聞いてください。</p></div>';st.classList.remove('s1','s2','s3','s4','done');qb.forEach(b=>{b.classList.remove('done');b.setAttribute('aria-pressed','false')});nx()};
+ qb.forEach((b,i)=>b.addEventListener('click',()=>{au=0;ask(i)}));$('[data-again]',st).addEventListener('click',()=>{reset();au=1;L(nextAuto,500)});
+ if(RM){n=4;tap.hidden=true;[0,1,2,3].forEach(i=>link(i))}else{reset();new IntersectionObserver(e=>{if(e[0].isIntersecting&&au&&!n&&!busy)L(nextAuto,600)},{threshold:.4}).observe(st)}}
+
+// HPとLINE：項目を押すと、スマホの中がその操作に変わる
+const dm=$('#demo');if(dm){const duo=$('.duo',dm),its=$$('.it',dm),N=its.length;let cur=0,auto=!RM,vis=0,dt=[],ct;
+ const sc=b=>document.getElementById(b.dataset.s);
+ $$('.ty',dm).forEach(e=>e.dataset.full=e.textContent);
+ const fin=s=>{$$('[data-t]',s).forEach(e=>{if(!e.classList.contains('tap'))e.classList.add('on');if(e.dataset.full)e.textContent=e.dataset.full});$$('[data-x]',s).forEach(e=>e.classList.add('off'));$$('.pd',s).forEach(e=>e.classList.remove('pd'))};
+ const play=s=>{dt.forEach(clearTimeout);dt=[];if(RM){fin(s);return}
+  $$('[data-t]',s).forEach(e=>{e.classList.remove('on');if(e.dataset.full)e.textContent='';dt.push(setTimeout(()=>{e.classList.add('on');if(e.dataset.full){let k=0;const f=e.dataset.full,ty=()=>{e.textContent=f.slice(0,++k);if(k<f.length)dt.push(setTimeout(ty,110))};ty()}},+e.dataset.t))});
+  $$('[data-x]',s).forEach(e=>{e.classList.remove('off');dt.push(setTimeout(()=>e.classList.add('off'),+e.dataset.x))});
+  $$('[data-p]',s).forEach(e=>{e.classList.remove('pd');dt.push(setTimeout(()=>e.classList.add('pd'),+e.dataset.p))})};
+ const show=i=>{dt.forEach(clearTimeout);fin(sc(its[cur]));cur=i;const s=sc(its[i]),ph=s.closest('.ph');
+  its.forEach((b,j)=>{b.classList.toggle('cur',j===i);b.setAttribute('aria-pressed',j===i);b.classList.remove('run')});
+  duo.classList.toggle('f-ln',ph.classList.contains('ln'));$$('.sc',ph).forEach(x=>x.classList.toggle('cur',x===s));play(s);
+  clearTimeout(ct);if(auto&&vis){void its[i].offsetWidth;its[i].classList.add('run');ct=setTimeout(()=>{if(vis&&auto)show((cur+1)%N)},5400)}};
+ $$('.sc.cur',dm).forEach(fin);
+ its.forEach((b,i)=>b.addEventListener('click',()=>{auto=false;clearTimeout(ct);show(i);if(SM()){const r=duo.getBoundingClientRect();if(r.top<0||r.bottom>innerHeight)duo.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}}));
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis){if(auto)show(cur)}else{clearTimeout(ct);dt.forEach(clearTimeout);fin(sc(its[cur]));its.forEach(b=>b.classList.remove('run'))}},{threshold:.3}).observe(duo)}
+
+// 事業：押すと弾み、その位置から円で広がる。閉じると元の丸へ戻る
+$$('[data-open]').forEach(b=>{const d=document.getElementById(b.dataset.open),set=()=>{const r=b.getBoundingClientRect();d.style.setProperty('--x',r.left+r.width/2+'px');d.style.setProperty('--y',r.top+r.height/2+'px');d.style.setProperty('--r',r.width/2+'px')};
+ b.addEventListener('click',()=>{b.classList.remove('boing');void b.offsetWidth;b.classList.add('boing');setTimeout(()=>{b.classList.remove('boing');set();d.showModal();void d.offsetWidth;d.classList.add('wide')},RM?0:640)});
+ const close=(go,fc)=>{set();d.classList.remove('wide');setTimeout(()=>{d.close();if(go){go.scrollIntoView({behavior:RM?'auto':'smooth'});if(fc)fc.focus({preventScroll:true})}else b.focus()},RM?0:720)};
+ $('[data-close]',d).addEventListener('click',()=>close());d.addEventListener('cancel',e=>{e.preventDefault();close()});
+ $$('a[href^="#"]',d).forEach(a=>a.addEventListener('click',e=>{e.preventDefault();close($(a.getAttribute('href')),pick(a))}))});
+
+// フォーム（見本）
+const fm=$('.form');if(fm)fm.addEventListener('submit',e=>{e.preventDefault();$('.msg',fm).textContent='見本のため、送信はされません。送信先が決まると、ここから届くようになります。'});
+})();
+</script>
+</body>
+</html>
